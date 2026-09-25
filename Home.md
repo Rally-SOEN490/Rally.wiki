@@ -1,1 +1,1 @@
-Welcome to the FriedChicken wiki!
+Welcome to the Rally wiki!
