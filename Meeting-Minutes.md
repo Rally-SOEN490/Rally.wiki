@@ -60,3 +60,30 @@
 | Complete the project scope and level-of-effort form | Everyone | — |
 | Complete assigned Iteration 1 tasks | Assigned team members | **October 3, 2026** |
 | Fill out the When2Meet poll to determine the weekly meeting schedule | Everyone | — |
+
+## Team Meeting #2 — UI Design Meeting
+
+**Date:** September 22, 2026  
+**Note Taker:** Hoang Vu
+
+### Attendance
+
+| Status | Members |
+|---|---|
+| **Present** | Hoang Vu, My Linh, Emily, Botao |
+| **Absent** | Ayman, Chau *(Stakeholder)*, Francois, Haichuan, Madison, Victor, Vincent |
+
+### Discussion
+
+- Discussed the overall **visual style and atmosphere** we want the application to have.
+- Established a general idea for the **application layout and structure** based on the Figma designs.
+- Divided the work for creating the **Iteration 1 mockups** among team members.
+
+### Action Items
+
+| Action Item | Assigned To | Deadline |
+|---|---|---|
+| Create the **Sign Up page** mockup | Botao | **October 3, 2026** |
+| Create the **Profile page** mockup | Hoang Vu | **October 3, 2026** |
+| Create the **Homepage** mockup | Emily | **October 3, 2026** |
+| Create the **Search page** mockup | My Linh | **October 3, 2026** |
