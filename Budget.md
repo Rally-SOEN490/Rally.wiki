@@ -1,0 +1,22 @@
+## Estimated Project Costs
+
+The project will prioritize free-tier and open-source technologies to minimize development and hosting costs. The following table provides an estimated budget for the planned technology stack.
+
+| Technology / Service | Purpose | Estimated Cost | Free Tier / Option | Expected Cost |
+|---|---|---:|:---:|---:|
+| **Expo / React Native** | Mobile application development | $0 | ✓ | **$0** |
+| **Node.js + TypeScript** | Backend / REST API | $0 | ✓ | **$0** |
+| **MongoDB Atlas** | Database storage | $0–$10/month | ✓ | **$0** |
+| **Firebase Authentication** | User authentication | $0 | ✓ | **$0** |
+| **Cloud Hosting** | Backend / API hosting | $0–$10/month | ✓ | **$0** |
+| **Domain Name** *(Optional)* | Custom project URL | ~$15–$25/year | — | **$0–$25** |
+| **Total Estimated Cost** | | | | **$0–$25** |
+
+### Cost Assumptions
+
+- The project will use **free tiers wherever possible**.
+- **Expo / React Native** and **Node.js / TypeScript** are open-source technologies with no licensing costs.
+- **MongoDB Atlas** and **Firebase Authentication** will initially use their available free tiers.
+- A free-tier cloud hosting provider will be used for the backend where possible.
+- A custom domain is **optional** and will only be purchased if required.
+- The project is expected to remain within the approximately **$200 project budget**.
