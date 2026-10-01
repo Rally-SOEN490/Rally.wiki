@@ -11,3 +11,13 @@ End-to-end tests are perfect to simulate complete user workflows. There will be 
 
 # UI Testing
 React Native has useful libraries to test UI components. The React Native Testing Library will be used to test UI components such as buttons and error messages. 
+
+# Performance Testing
+Performance testing will be used to ensure that the application remains responsive as the amount of data and number of users increases. This will be particularly important for operations such as tournament searches, loading large tournament brackets, calculating standings, and retrieving player statistics.
+
+These tests will measure factors such as API response time, database query performance and application responsiveness that will help identify performance bottlenecks before they affect users.
+
+# Continuous Integration
+Testing will be integrated directly into the development pipeline using GitHub Actions. Whenever a pull request is created or updated, automated checks will run to verify the changes. A pull request will only be eligible for merging once the required checks have successfully passed. This ensures that new changes do not introduce regressions into existing functionality.
+
+The main branch will be protected so that developers cannot directly push changes to it. Changes must go through a pull request and successfully pass the required automated tests before being merged.
