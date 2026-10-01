@@ -1,0 +1,13 @@
+The developement of this software will be paired with extensive testing to achieve product confidence and ensure quality. Automated tests will run continuously in our developement pipeline to make sure the code pushed by the developers are up to standards. Unit tests will cover the code at the deepest level while a combination of other more complicated types will be in charge of the software at a wider scope. Each epic features will contain a test plan documenting a list of tests needed to be done. Unit tests will not be included in these test plans due to the sheer volume of them. The test plans are mostly designed for other testing strategies such as performance, integration testing, end-to-end, etc.
+
+# Unit Testing
+Each developer is expected to write and include unit tests for their code. A pull request for a new feature will not be allowed to close without new or failing tests. These tests are used to ensure code logic at the deepest level. 
+
+# Integration Testing
+These tests make sure that the components of our software work together. For example, firebase authentification properly gives access to the right features in our backend. 
+
+# End-to-End Testing
+End-to-end tests are perfect to simulate complete user workflows. There will be less of them compared to other ones but one of them failing could quickly indicate critical errors in the system. Additionnaly, since they are ran on a running system, every UI change can be observed, making it a great addition to the UI tests. Detox and Maestro are two examples of testing tools that bridge UI and backend testing. 
+
+# UI Testing
+React Native has useful libraries to test UI components. The React Native Testing Library will be used to test UI components such as buttons and error messages. 
