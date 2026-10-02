@@ -1,0 +1,3 @@
+At the beginning of the project, there are several areas where we have limited experience and will need to develop additional knowledge. These include designing a large-scale web application, implementing secure user authentication and authorization, managing and designing a database for tournaments and registrations, and learning how to properly deploy and maintain the application. We will acquire this knowledge through official documentation, tutorials, technical articles, examples, and experimentation while building the application. 
+
+As the project progresses, we will update this section to document the specific technologies and concepts we had to learn, how we learned them, and how we applied that knowledge to the project.
