@@ -1,4 +1,4 @@
-### Legal and Ethical Issues
+# Legal and Ethical Issues
 
 **Privacy and personal data (including minors):** Rally collects only the data it needs and requires explicit consent through unticked checkboxes, and it handles personal data in line with applicable privacy laws. Users must be 14 or older, profiles of users under 18 are private by default, and organizer accounts require users to be 18 or older and be approved by an administrator. Users can view, correct, and delete their data. See the User Consent and EULA.
 
@@ -14,7 +14,7 @@
 
 **Impact on jobs and careers:** Rally doesn't replace any jobs. It reduces manual work for tournament organizers (spreadsheets, forms, messaging), but organizers still run their events and make the final decisions.
 
-### Agreements and Documents
+# Agreements and Documents
 
 Software license: [LICENSE]
 
