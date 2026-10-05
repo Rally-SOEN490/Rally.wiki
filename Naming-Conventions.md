@@ -1,8 +1,6 @@
-# Naming Conventions
-
 We will follow standardized naming conventions throughout the codebase to maintain consistency, improve readability, and facilitate navigation and collaboration.
 
-## Ticket/issue Naming
+## Ticket/Issue & PR Title Naming
 **Naming format:`RALLY-XXXX: Title`**<br>
 Ticket IDs are assigned sequentially, starting from **RALLY-1: Title**
 
@@ -22,4 +20,50 @@ RALLY-1024 ❌
 feature/RALLY-1024 ✅
 bug/RALLY-1025 ✅
 doc/RALLY-1026 ✅
+```
+
+## Frontend Casing
+Naming conventions follow standard React practices
+* React components and component file names use **PascalCase**
+```
+<loginForm /> ❌
+<login-form /> ❌
+<LoginForm /> ✅
+```
+* Variables, functions, and event handlers use **CamelCase**
+```
+const full_name = "John Doe"; ❌
+const fullName = "John Doe"; ✅
+function HandleSubmit() {} ❌
+function handleSubmit() {} ✅
+```
+* Fixed configuration constants use **UPPER_SNAKE_CASE**
+```
+const max_retries = 3; ❌
+const MAX_RETRIES = 3; ✅
+```
+
+## Backend Casing
+Naming conventions follow standard TypeScript practices
+* File names use **kebab-case**
+```
+userService.ts ❌
+user-service.ts ✅
+```
+* Variables, functions, methods, and properties use **camelCase**
+```
+const full_name = "John Doe"; ❌
+const fullName = "John Doe"; ✅
+function GetUserData() {} ❌
+function getUserData() {} ✅
+```
+* Classes, types, and enums use **PascalCase**
+```
+class userService {} ❌
+class UserService {} ✅
+```
+* Fixed configuration constants use **UPPER_SNAKE_CASE**
+```
+const max_retries = 3; ❌
+const MAX_RETRIES = 3; ✅
 ```
