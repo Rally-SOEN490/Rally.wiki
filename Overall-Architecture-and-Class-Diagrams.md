@@ -312,3 +312,7 @@ For subsequent iterations, describe only changes to existing diagrams.
 If nothing changes, record:
 
 > No architecture change this iteration.
+
+## AI-use acknowledgment
+
+Codex helped draft and organize this page using Rally’s issues and existing Wiki decisions.
