@@ -1,7 +1,8 @@
 This section present the UI mockups corresponding to user stories planned for each sprint. 
  
 ### Iteration 1 Mockups
-**Note:** These mockups are not related to a specific user story yet. The main pages of each component from the navigation bar was created to give a general idea of what they should look like and what they should contain.  
+**Note:** These mockups are not related to a specific user story yet. The main pages of each component from the navigation bar was created to give a general idea of what they should look like and what they should contain.
+
 **Description:** Allows users to create a new account to save personal preferences, log into an existing account to access their personal dashboard and reset passwords to recover their account. 
 <img width="1031" height="729" alt="image" src="https://github.com/user-attachments/assets/b84b54d4-35d7-4b9d-85e7-59a01fcb7a77" />
 **Personas:** Marc-Antoine (Organizer), Sophie (Team Captain), Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use this screen to create a personal account to save preferences, log into their account to view their saved preferences and reset their password to regain access to their personalized preferences. 
