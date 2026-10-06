@@ -347,3 +347,7 @@ Before general release or project completion, provide:
 - Ongoing operating-cost estimate.
 - Organizer approval and moderation procedures.
 - Current architecture, domain model, and decision records.
+
+## AI-use acknowledgment
+
+Codex helped draft and organize this deployment plan using Rally’s issues and Wiki.
