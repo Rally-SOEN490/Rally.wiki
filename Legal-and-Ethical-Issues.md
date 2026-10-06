@@ -16,7 +16,7 @@
 
 # Agreements and Documents
 
-Software license: [LICENSE]
+[Software License](https://github.com/Rally-SOEN490/Rally/blob/main/LICENSE)
 
 [User Consent and EULA](https://github.com/Rally-SOEN490/Rally/wiki/User-consent-and-End%E2%80%90User-License-Agreement)
 
