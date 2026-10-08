@@ -1,4 +1,4 @@
-## Stakeholder Meeting #1
+## Meeting #1
 
 **Date:** September 14, 2026  
 **Note Taker:** Hoang Vu
@@ -34,7 +34,7 @@
 ---
 
 
-## Team Meeting #1
+## Meeting #2
 
 **Date:** September 22, 2026  
 **Note Taker:** Hoang Vu
@@ -62,7 +62,7 @@
 | Complete assigned Iteration 1 tasks | Assigned team members | **October 3, 2026** |
 | Fill out the When2Meet poll to determine the weekly meeting schedule | Everyone | — |
 
-## Team Meeting #2 — UI Design Meeting
+## Meeting #3 — UI Design Meeting
 
 **Date:** September 24, 2026  
 **Note Taker:** Hoang Vu
@@ -89,7 +89,7 @@
 | Create the **Homepage** mockup | Emily | **October 3, 2026** |
 | Create the **Search page** mockup | My Linh | **October 3, 2026** |
 
-## Team Meeting #3 — Weekly Stand-Up
+## Meeting #4 — Weekly Stand-Up
 
 **Date:** October 2, 2026  
 **Note Taker:** Hoang Vu
@@ -117,7 +117,7 @@
 | Create the **Event page** mockup | Hoang Vu | **October 6, 2026** |
 | Ask Chau about how **tournament creation** works | Hoang Vu | **October 7, 2026** |
 
-## Stakeholder Meeting #2
+## Meeting #5
 
 **Date:** October 7, 2026  
 **Note Taker:** Emily Ng
