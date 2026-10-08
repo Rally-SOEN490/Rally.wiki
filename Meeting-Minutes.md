@@ -33,46 +33,6 @@
 
 ---
 
-## Stakeholder Meeting #2
-
-**Date:** October 7, 2026  
-**Note Taker:** Emily Ng
-
-### Attendance
-
-| Status | Members |
-|---|---|
-| **Present** | Hoang Vu, Emily, My Linh, Francois, Haichuan, Madison, Chau *(Stakeholder)* |
-| **Absent** | Ayman, Victor, Vincent, Botao |
-
-### Discussion
-
-We presented the Iteration 1 mockups to the stakeholder and received feedback.
-
-- **Profile:** Show specific tournament levels rather than a single overall level. Add gender and date of birth fields. Remove the position field and replace it with an "interested in" section and a status.
-- **Status Updates:** Let players post a short status (e.g., "looking for a girl middle this weekend" or "excited for tournament this weekend").
-- **Awards:** Allow players to give awards at any time, which would serve as the equivalent of following someone on Instagram.
-- **Account Types:** Separate **organizer** and **player** accounts. In settings, add a button to request organizer access. Requests will need someone to review and approve them.
-- **App Name:** Come up with a new name for the application.
-- **Home Page:** Decide whether the home page should focus on tournaments or players.
-- **Monetization Ideas:**
-  - Paid notifications
-  - Subscription-based model
-  - Reference point: MyTeamClick charges $2 per player per tournament
-- **Marketing:** Create a waitlist page for marketing purposes.
-- **Iteration 2 Planning:** Refine user stories, add a toggle button to switch views for tournaments, and split the work into the Accounts and Player Profile epics plus a CI/CD
-
-### Action Items
-
-| Action Item | Assigned To | Deadline |
-|---|---|---|
-| Refine user stories | Everyone | — |
-| Talk to Kevin | My Linh | — |
-| Complete the **Accounts Epic** | My Linh, Emily, Botao, Hoang Vu, Madison | **October 13, 2026** |
-| Complete the **Player Profile Epic** | Francois, Vincent, Victor, Ayman, Haichuan | **October 20, 2026** |
-| Set up the **CI/CD pipeline** | Haichuan, Emily | — |
-
----
 
 ## Team Meeting #1
 
@@ -156,4 +116,44 @@ We presented the Iteration 1 mockups to the stakeholder and received feedback.
 | Complete the **Architecture Choice** and **Class Diagram** sections of the Wiki | Victor | **October 6, 2026** |
 | Create the **Event page** mockup | Hoang Vu | **October 6, 2026** |
 | Ask Chau about how **tournament creation** works | Hoang Vu | **October 7, 2026** |
+
+## Stakeholder Meeting #2
+
+**Date:** October 7, 2026  
+**Note Taker:** Emily Ng
+
+### Attendance
+
+| Status | Members |
+|---|---|
+| **Present** | Hoang Vu, Emily, My Linh, Francois, Haichuan, Madison, Chau *(Stakeholder)* |
+| **Absent** | Ayman, Victor, Vincent, Botao |
+
+### Discussion
+
+We presented the Iteration 1 mockups to the stakeholder and received feedback.
+
+- **Profile:** Show specific tournament levels rather than a single overall level. Add gender and date of birth fields. Remove the position field and replace it with an "interested in" section and a status.
+- **Status Updates:** Let players post a short status (e.g., "looking for a girl middle this weekend" or "excited for tournament this weekend").
+- **Awards:** Allow players to give awards at any time, which would serve as the equivalent of following someone on Instagram.
+- **Account Types:** Separate **organizer** and **player** accounts. In settings, add a button to request organizer access. Requests will need someone to review and approve them.
+- **App Name:** Come up with a new name for the application.
+- **Home Page:** Decide whether the home page should focus on tournaments or players.
+- **Monetization Ideas:**
+  - Paid notifications
+  - Subscription-based model
+  - Reference point: MyTeamClick charges $2 per player per tournament
+- **Marketing:** Create a waitlist page for marketing purposes.
+- **Iteration 2 Planning:** Refine user stories, add a toggle button to switch views for tournaments, and split the work into the Accounts and Player Profile epics plus a CI/CD
+
+### Action Items
+
+| Action Item | Assigned To | Deadline |
+|---|---|---|
+| Refine user stories | Everyone | — |
+| Talk to Kevin | My Linh | — |
+| Complete the **Accounts Epic** | My Linh, Emily, Botao, Hoang Vu, Madison | **October 13, 2026** |
+| Complete the **Player Profile Epic** | Francois, Vincent, Victor, Ayman, Haichuan | **October 20, 2026** |
+| Set up the **CI/CD pipeline** | Haichuan, Emily | — |
+
 
