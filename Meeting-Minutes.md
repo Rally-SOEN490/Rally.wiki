@@ -129,3 +129,31 @@ We presented the Iteration 1 mockups to the stakeholder and received feedback.
 | Create the **Homepage** mockup | Emily | **October 3, 2026** |
 | Create the **Search page** mockup | My Linh | **October 3, 2026** |
 
+## Team Meeting #3 — Weekly Stand-Up
+
+**Date:** October 2, 2026  
+**Note Taker:** Hoang Vu
+
+### Attendance
+
+| Status | Members |
+|---|---|
+| **Present** | Hoang Vu, My Linh, Emily, Botao |
+| **Absent** | Ayman, Chau *(Stakeholder)*, Francois, Haichuan, Madison, Victor, Vincent |
+
+### Discussion
+
+- Checked in on the progress of each team member's assigned tasks.
+- Reviewed the current mockups and discussed modifications, particularly improvements needed in the **Profile** section.
+- Decided which pages will be accessible through each section of the **bottom navigation menu**.
+- Discussed the approach for **Iteration 2**.
+- Agreed that **Iteration 2 will mark the beginning of the coding phase**, with the **Login** and **Profile** pages being the likely starting points.
+
+### Action Items
+
+| Action Item | Assigned To | Deadline |
+|---|---|---|
+| Complete the **Architecture Choice** and **Class Diagram** sections of the Wiki | Victor | **October 6, 2026** |
+| Create the **Event page** mockup | Hoang Vu | **October 6, 2026** |
+| Ask Chau about how **tournament creation** works | Hoang Vu | **October 7, 2026** |
+
