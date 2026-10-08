@@ -126,8 +126,8 @@
 
 | Status | Members |
 |---|---|
-| **Present** | Hoang Vu, Emily, My Linh, Francois, Haichuan, Madison, Chau *(Stakeholder)* |
-| **Absent** | Ayman, Victor, Vincent, Botao |
+| **Present** | Hoang Vu, Emily, My Linh, Francois, Vincent, Haichuan, Madison, Chau *(Stakeholder)* |
+| **Absent** | Ayman, Victor, Botao |
 
 ### Discussion
 
