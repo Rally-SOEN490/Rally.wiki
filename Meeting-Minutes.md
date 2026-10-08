@@ -64,7 +64,7 @@
 
 ## Team Meeting #2 — UI Design Meeting
 
-**Date:** September 22, 2026  
+**Date:** September 24, 2026  
 **Note Taker:** Hoang Vu
 
 ### Attendance
