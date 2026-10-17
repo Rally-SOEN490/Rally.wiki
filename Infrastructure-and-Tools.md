@@ -80,6 +80,10 @@ The wiki holds the documentation pages the course asks for, including this one.
 
 The test libraries are on [Testing plan and continuous integration](Testing-Plan-and-Continuous-Integration) and the load-testing tools are on [Performance](Performance). Both pages list candidates, and this page will name the ones we pick.
 
+### Code quality tools
+
+SonarQube cloud (also known simply as SonarCloud) will be used to ensure consistent code quality by enforcing a certain code coverage threshold. It's Quality Gate feature will be used as a non-ambiguous way to determine if a PR should be merged. If a PR does not have enough test coverage on the new code, it will be prevented from being merged into the main branch.
+
 ## Hosting
 
 Hosting for the web build and the API is covered on the deployment plan page. The API keeps live-update connections open, so it can't run on serverless functions or on a host that sleeps when idle.
