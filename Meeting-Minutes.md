@@ -156,4 +156,51 @@ We presented the Iteration 1 mockups to the stakeholder and received feedback.
 | Complete the **Player Profile Epic** | Francois, Vincent, Victor, Ayman, Haichuan | **October 20, 2026** |
 | Set up the **CI/CD pipeline** | Haichuan, Emily | — |
 
+## Meeting #6
+
+**Date:** October 14, 2026  
+**Note Taker:** My Linh Tang
+
+
+
+## Meeting #7
+
+**Date:** October 21, 2026  
+**Note Taker:** My Linh Tang
+
+### Discussion
+
+
+### Attendance
+
+| Status | Members |
+|---|---|
+| **Present** | Hoang Vu, Emily, My Linh, Francois, Vincent, Haichuan, Ayman, Victor, Botao|
+| **Absent** | Madison |
+
+### Discussion
+
+The team discussed the previous iteration and identified areas for improvement in the team's workflow and collaboration. 
+
+- **Team Motivation and Participation**: Encourage team members to stay motivated and contribute consistently throughout the iteration. 
+- **Timely Pull Requests**: Avoid waiting until the last minute to push change and create PRs since this leaves insufficient time for other team members to review the work properly. 
+
+### Action Items
+
+| Action Item | Assigned To | Deadline |
+|---|---|---|
+| Add AI declarations to all PRs and files, including those completed in Iterations 1 and 2 | Everyone | **As soon as possible**|
+| Read the rubric and familiarize themselves with the checklist| Everyone | **As soon as possible**|
+| Associate tasks and PRs with the appropriate milestone | Everyone | Ongoing |
+| Finish the **Player Profile Epic** | Francois, Vincent, Victor, Ayman, Haichuan | **November 3rd, 2026** |
+| Complete the **Settings** Page and **Nav Bar** Page with the associated mockups | Hoang Vu, Emily | **November 3rd, 2026**  |
+| Complete the **Discovery** Epic with the associated mockups| My-Linh, Victor, Madison, Francois, Vincent | **November 3rd, 2026**  |
+| Host **Database** and set up docker| Botao | **November 3rd, 2026**|
+| **Database Architecture** | Ayman, Hoang Vu, Francois, Botao | **November 3rd, 2026**|
+| Update **Wiki** | Ayman | **November 3rd, 2026** |
+| Figure out **tournaments and schedule** with its associated mockups | Hoang Vu, Francois, Emily | **November 3rd, 2026**|
+| Update **Mockups** with comments and link with user stories | My-Linh | **November 3rd, 2026**|
+| Figure out **user story points** | Hoang Vu | **November 3rd, 2026**|
+| Create **Test Plan** for each epic & code quality report| Haichuan | **November 3rd, 2026**|
+
 
