@@ -161,15 +161,21 @@ We presented the Iteration 1 mockups to the stakeholder and received feedback.
 **Date:** October 14, 2026  
 **Note Taker:** My Linh Tang
 
+### Attendance
 
+| Status | Members |
+|---|---|
+| **Present** | Hoang Vu, Emily, My Linh, Francois, Vincent, Haichuan, Ayman, Victor, Botao, Madison|
+| **Absent** |  |
+
+### Discussion
+
+The team checked in on the progress of the project and discussed the current development status. The team also decided to switch the database from MongoDB to SQL to better align with the project's requirements.
 
 ## Meeting #7
 
 **Date:** October 21, 2026  
 **Note Taker:** My Linh Tang
-
-### Discussion
-
 
 ### Attendance
 
