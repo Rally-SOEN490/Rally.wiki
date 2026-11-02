@@ -8,15 +8,17 @@ The project will prioritize free-tier and open-source technologies to minimize d
 | **Node.js + TypeScript** | Backend / REST API | $0 | ✓ | **$0** |
 | **MongoDB Atlas** | Database storage | $0–$10/month | ✓ | **$0** |
 | **Firebase Authentication** | User authentication | $0 | ✓ | **$0** |
+| **Cloudflare R2** | Profile photo storage | $0–$5/month | ✓ | **$0–$5** |
 | **Cloud Hosting** | Backend / API hosting | $0–$10/month | ✓ | **$0** |
 | **Domain Name** *(Optional)* | Custom project URL | ~$15–$25/year | — | **$0–$25** |
-| **Total Estimated Cost** | | | | **$0–$25** |
+| **Total Estimated Cost** | | | | **$0–$30** |
 
 ### Cost Assumptions
 
 - The project will use **free tiers wherever possible**.
 - **Expo / React Native** and **Node.js / TypeScript** are open-source technologies with no licensing costs.
 - **MongoDB Atlas** and **Firebase Authentication** will initially use their available free tiers.
+- **Cloudflare R2** will use the free tier initially for profile photo storage, with costs only if usage increases.
 - A free-tier cloud hosting provider will be used for the backend where possible.
 - A custom domain is **optional** and will only be purchased if required.
 - The project is expected to remain within the approximately **$200 project budget**.
