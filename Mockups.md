@@ -85,7 +85,7 @@ This section present the UI mockups corresponding to user stories planned for ea
 
 **Personas:** Marc-Antoine (Organizer), Sophie (Team Captain), Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use this screen to look for what they need, either tournaments to join or players to find, from one page.
 
-### RALLY-112: Browser Tournaments
+### RALLY-112: Browse Tournaments
 **Description:** Shows tournaments as cards that can be searched and sorted. Each card shows the date, name, time, venue, tags (surface and team size, format and level), price per team and how many spots are left, with a Register button.
 
 <img width="535" height="614" alt="Screenshot 2026-11-04 at 7 58 17 PM" src="https://github.com/user-attachments/assets/1a721e22-378e-46ec-a598-1601a7ebfa82" />
