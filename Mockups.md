@@ -3,7 +3,7 @@ This section present the UI mockups corresponding to user stories planned for ea
 ## Iteration 1 Mockups
 **Note:** These mockups are not related to a specific user story yet. The main pages of each component from the navigation bar was created to give a general idea of what they should look like and what they should contain.
 
-### Sign Up Page + Login Page + Reset Password Page
+### Sign Up Page + Login Page + Reset Password Page 
 **Description:** Allows users to create a new account to save personal preferences, log into an existing account to access their personal dashboard and reset passwords to recover their account. 
 
 <img width="1031" height="729" alt="image" src="https://github.com/user-attachments/assets/b84b54d4-35d7-4b9d-85e7-59a01fcb7a77" />
@@ -37,3 +37,83 @@ This section present the UI mockups corresponding to user stories planned for ea
 <img width="330" height="723" alt="image" src="https://github.com/user-attachments/assets/c609731a-713a-4bcc-98b7-e3d2e041a5bd" />
 
 **Personas:** Marc-Antoine (Organizer), Sophie (Team Captain), Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would view this screen when they first open the application after signing/logging in. They can view a welcome message and latest announcements, as well as access tournaments or recruiting teams from this screen. 
+
+
+## Iteration 2 Mockups
+**Note:** This section presents the mockups for the user stories planned in Iteration 2: the authentication pages, which first appeared in Iteration 1 and now have comments explaining each element and some mockups of the Search page.
+
+### RALLY-15: Sign Up
+**Description:** Allows new users to create an account with their full name, e-mail and password. A confirmation e-mail is sent to verify the address.
+
+<img width="428" height="662" alt="Screenshot 2026-11-04 at 7 52 29 PM" src="https://github.com/user-attachments/assets/10289daf-c137-4a5d-a173-ce7f715f921a" />
+
+**Personas:** Marc-Antoine (Organizer), Sophie (Team Captain), Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use this screen to create a personal account, so their preferences, teams and tournaments are saved.
+
+### RALLY-16: Sign In
+**Description:** Allows existing users to log in with their e-mail and password. A "Forgot?" link leads to the reset password screen, and new users can go to Sign Up from the same screen.
+
+<img width="386" height="654" alt="Screenshot 2026-11-04 at 7 53 23 PM" src="https://github.com/user-attachments/assets/bebfa4fc-b629-45ac-b58e-05e1dc942e4b" />
+
+**Personas:** Marc-Antoine (Organizer), Sophie (Team Captain), Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use this screen to log in and access their saved preferences and personal dashboard.
+
+### RALLY-18: Reset a forgotten password
+**Description:** Allows users who can't access their account to enter their e-mail and receive a link to reset their password.
+
+<img width="409" height="653" alt="Screenshot 2026-11-04 at 7 53 36 PM" src="https://github.com/user-attachments/assets/25a17695-81dd-4d40-aa83-55c60ac30238" />
+
+**Personas:** Marc-Antoine (Organizer), Sophie (Team Captain), Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use this screen to regain access to their account and their saved preferences when they forget their password.
+
+### RALLY-20: Delete my account
+**Description:** Allows users to permanently delete their account from the Settings page. A confirmation dialog explains that the profile, teams and tournament history are removed, and asks for the e-mail and password before deleting. A message confirms the deletion.
+
+<img width="847" height="599" alt="Screenshot 2026-11-04 at 7 54 07 PM" src="https://github.com/user-attachments/assets/35f68608-ca3d-4fe7-bb0c-1370a1c7680f" />
+
+**Personas:** Marc-Antoine (Organizer), Sophie (Team Captain), Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use this screen if they no longer want to use the app and want their data removed.
+
+### RALLY-21: Change email or password
+**Description:** Allows users to change their e-mail address or password from the Settings page. Both forms ask for the current password first. A new e-mail only takes effect after the user clicks the verification link sent to it, and a new password takes effect right away.
+
+<img width="818" height="579" alt="Screenshot 2026-11-04 at 7 54 45 PM" src="https://github.com/user-attachments/assets/7344c7d6-1a8c-45cb-9365-eeb16156273a" />
+<img width="876" height="631" alt="Screenshot 2026-11-04 at 7 55 14 PM" src="https://github.com/user-attachments/assets/9da0e330-ea24-4ec5-800a-bd870d4cad19" />
+
+**Personas:** Marc-Antoine (Organizer), Sophie (Team Captain), Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use these screens to keep their account secure and reachable.
+
+### RALLY-111: Search Page Toggle
+**Description:** Allows users to switch the Search page between Tournaments and Players. The search bar placeholder and the results list change with the toggle, and text search filters the selected list by name.
+
+<img width="760" height="551" alt="Screenshot 2026-11-04 at 7 56 40 PM" src="https://github.com/user-attachments/assets/74ea0c09-c04f-401a-a196-5fcf02857cd9" />
+
+**Personas:** Marc-Antoine (Organizer), Sophie (Team Captain), Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use this screen to look for what they need, either tournaments to join or players to find, from one page.
+
+### RALLY-112: Browser Tournaments
+**Description:** Shows tournaments as cards that can be searched and sorted. Each card shows the date, name, time, venue, tags (surface and team size, format and level), price per team and how many spots are left, with a Register button.
+
+<img width="535" height="614" alt="Screenshot 2026-11-04 at 7 58 17 PM" src="https://github.com/user-attachments/assets/1a721e22-378e-46ec-a598-1601a7ebfa82" />
+
+**Personas:** Sophie (Team Captain) and Marc-Antoine (Organizer) would use this screen to find and register for tournaments that fit their team. Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use it to find a tournament that suits their level.
+
+
+### RALLY-115: Browse Players
+**Description:** Shows players as summary cards that can be searched. Each card shows the player's name, an overview of matches, wins and events, and an "Interested in" row of tags (such as level and position), with View profile and Message buttons.
+
+<img width="538" height="626" alt="Screenshot 2026-11-04 at 7 57 29 PM" src="https://github.com/user-attachments/assets/a6f50785-a839-4e17-9655-3e93cbb234fa" />
+
+**Personas:** Sophie (Team Captain) and Marc-Antoine (Organizer) would use this screen to find players to invite to their team. Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use it to find people to play with.
+
+## Iteration 3 Mockups
+**Note:** For RALLY-112 and RALLY-115, the filtering mockups were added to the Iteration 2 mockups. The cards, search and sort are described in Iteration 2 above. This section only shows what's new.
+
+### RALLY-112: Browse Tournaments
+**Description:** A filter sheet opens from the filter button. Tournaments can be filtered by date, format, level, surface and team size, venue, price per team and spots available. Applied filters show as removable chips with a Clear All link, and a badge on the filter button shows how many are active.
+
+<img width="824" height="557" alt="Screenshot 2026-11-04 at 7 59 55 PM" src="https://github.com/user-attachments/assets/0d30eb01-4545-4c69-bb9b-229e1f8d1f3c" />
+
+**Personas:** Marc-Antoine (Organizer), Sophie (Team Captain), Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use the filters to narrow the list to tournaments that suit them.
+
+### RALLY-115: Browse Players
+**Description:** A filter sheet opens from the filter button. Players can be filtered by level, position and "Interested in", and the filters are applied with the Apply button.
+
+<img width="451" height="537" alt="Screenshot 2026-11-04 at 8 00 07 PM" src="https://github.com/user-attachments/assets/6edfed2e-51f5-42fb-8404-ce40641b7954" />
+
+**Personas:** Sophie (Team Captain) and Marc-Antoine (Organizer) would use the filters to find players who fit their team's needs. Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use them to find players at a similar level.
+
