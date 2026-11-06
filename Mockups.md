@@ -117,3 +117,31 @@ This section present the UI mockups corresponding to user stories planned for ea
 
 **Personas:** Sophie (Team Captain) and Marc-Antoine (Organizer) would use the filters to find players who fit their team's needs. Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use them to find players at a similar level.
 
+### RALLY-48: Create Tournaments
+
+**Description:** The first step of the tournament creation flow (Setup). The organizer enters the tournament name, location, number of courts, start and end dates and times, registration open and close dates, and a description with the rules. A note says they can publish now and set up pools, playoffs and the schedule once teams have registered.
+
+<img width="211" height="732" alt="Screenshot 2026-11-05 at 9 58 15 PM" src="https://github.com/user-attachments/assets/127c79f6-23ec-4c3f-826d-78d64dd9cb3b" />
+
+**Personas:** Marc-Antoine (Organizer) would use this screen to set up a new tournament with its basic details and registration window.
+
+### RALLY-49: Add divisions to my tournament
+
+**Description:** The second step of the tournament creation flow (Divisions). The organizer adds one or more divisions to the tournament. Each division has its own name, format (such as 6v6), type (co-ed, men or women), level range, maximum number of teams and price per team.
+
+<img width="259" height="656" alt="Screenshot 2026-11-05 at 9 58 32 PM" src="https://github.com/user-attachments/assets/2f76a857-91ca-4c3e-a05f-71abeec06d78" />
+
+**Personas:** Marc-Antoine (Organizer) would use this screen to offer different divisions in one tournament, so teams of different levels and types can register for the one that fits them.
+
+### RALLY-51: Publish my tournament
+
+**Description:** A confirmation dialog the organizer sees before publishing the schedule. It warns that all registered players will be notified that the schedule is out, and that later changes send a "Schedule updated" notification. The organizer can cancel ("Not yet") or confirm ("Publish").
+
+<img width="257" height="587" alt="Screenshot 2026-11-05 at 9 58 46 PM" src="https://github.com/user-attachments/assets/a1fdcde7-d688-46b9-a061-ca048262cc7d" />
+
+**Personas:** Marc-Antoine (Organizer) would use this screen to confirm the schedule is ready before players are notified, so he avoids publishing by mistake.
+
+### Other mockups 
+**Note:** These mockups were created during Iteration 3 and are not linked to a user story yet, because we are updating the user stories as we go. Comments and links to their user stories will be added in Iteration 4.
+
+<img width="934" height="701" alt="Screenshot 2026-11-05 at 10 00 21 PM" src="https://github.com/user-attachments/assets/e071d100-1d19-4072-803c-26b9904474c0" />
