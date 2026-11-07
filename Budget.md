@@ -17,7 +17,7 @@ The project will prioritize free-tier and open-source technologies to minimize d
 
 - The project will use **free tiers wherever possible**.
 - **Expo / React Native** and **Node.js / TypeScript** are open-source technologies with no licensing costs.
-- **MongoDB Atlas** and **Firebase Authentication** will initially use their available free tiers.
+- **Supabase** and **Firebase Authentication** will initially use their available free tiers.
 - **Cloudflare R2** will use the free tier initially for profile photo storage, with costs only if usage increases.
 - A free-tier cloud hosting provider will be used for the backend where possible.
 - A custom domain is **optional** and will only be purchased if required.
