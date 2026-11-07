@@ -6,7 +6,7 @@
 | --- | --- |
 | Expo web application | Render Static Site |
 | Fastify API and initial job processor | Paid, continuously running Render Web Service |
-| Application database | MongoDB Atlas |
+| Application database | Supabase |
 | Authentication | Firebase Authentication |
 | Photos and logos | Cloudflare R2 |
 | Application emails | Resend |
@@ -41,7 +41,7 @@ The instance size remains provisional until load testing demonstrates that it me
 
 | Environment | Purpose | Data and isolation |
 | --- | --- | --- |
-| Local development | Feature development and automated tests | Synthetic data, suitable Firebase emulation, and a transaction-capable MongoDB replica set |
+| Local development | Feature development and automated tests | Synthetic data, suitable Firebase emulation, and a transaction-capable Supabase replica set |
 | Staging | Integration testing, demonstrations, stakeholder signoff, and friends/family testing | Separate credentials, Firebase project, database, and storage bucket |
 | Production/pilot | Controlled alpha, beta, and eventual general release | Real data, restricted administration, backups, monitoring, and release controls |
 
@@ -224,9 +224,9 @@ Reference: [Resend pricing](https://resend.com/pricing).
 
 ## Backups and Recovery
 
-Do not assume a database free tier includes suitable managed backups. Confirm the selected Atlas tier and implement a supported procedure.
+Do not assume a database free tier includes suitable managed backups. Confirm with the selected tier and implement a supported procedure.
 
-Reference: [Atlas backup documentation](https://www.mongodb.com/docs/atlas/backup/cloud-backup/overview/).
+Reference: [Supabase backup documentation](https://supabase.com/docs/guides/platform/backups).
 
 Document and test:
 
