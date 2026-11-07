@@ -11,7 +11,7 @@ The architecture follows the technologies already recorded in [Infrastructure an
 | --- | --- |
 | Frontend | React Native with Expo, targeting web first |
 | Backend | Node.js, TypeScript, and Fastify |
-| Database | MongoDB Atlas through Mongoose |
+| Database | Supabase through Prisma |
 | Authentication | Firebase Authentication |
 | Image storage | Cloudflare R2 |
 | Application email | Resend |
@@ -32,23 +32,24 @@ Rally's most difficult operations are closely connected. Correcting a score may 
 
 ### Database Choice
 
-Keep MongoDB/Mongoose because the team has already selected it, but validate the model with a small correctness prototype before implementing every feature.
+Use Supabase with PostgreSQL and Prisma, as recorded in [Infrastructure and Tools](Infrastructure-and-Tools).
 
 **Advantages:**
 
-- Compatible with the selected TypeScript stack.
-- Flexible documents for configurable tournament rules.
-- Supports multi-document transactions on suitable deployments.
+- PostgreSQL's relational model fits Rally's events, tournaments, registrations, matches, and player statistics.
+- Foreign keys, unique constraints, and transactions help enforce data integrity.
+- Prisma provides a typed database client and supports versioned schema migrations.
+- Supabase provides a managed PostgreSQL service.
 
-**Disadvantages:**
+**Tradeoffs:**
 
-- No database-enforced foreign keys.
-- Relationships and historical consistency require application checks.
-- Cross-collection updates and concurrent changes need careful testing.
+- Schema changes require coordinated, versioned migrations.
+- Concurrent operations and transactions need careful design and testing.
+- Prisma's schema and migrations must stay aligned with the database.
 
-PostgreSQL would also fit Rally's relational data well. If the team reopens the database decision, compare both databases using the same registration and score-correction prototype. The diagrams below assume MongoDB.
+The diagrams below assume Supabase PostgreSQL.
 
-Reference: [MongoDB transactions](https://www.mongodb.com/docs/manual/core/transactions/).
+Reference: [Prisma transactions](https://www.prisma.io/docs/orm/prisma-client/queries/transactions).
 
 ## System Layers
 
@@ -62,19 +63,18 @@ Reference: [MongoDB transactions](https://www.mongodb.com/docs/manual/core/trans
 
 ### Dependency Rules
 
-1. Screens call the API; they do not access MongoDB.
+1. Screens call the API; they do not access the database.
 2. Routes call application services; they do not contain tournament algorithms.
-3. Domain logic does not depend on Fastify, Mongoose, Firebase, or external service SDKs.
+3. Domain logic does not depend on Fastify, Prisma, Firebase, or external service SDKs.
 4. Infrastructure implements interfaces used by application services.
 5. Shared frontend/backend packages contain public contracts and pure utilities, never credentials or database models.
 6. Client-side validation improves usability; the backend remains authoritative.
 
 ## High-Level Architecture Diagram
 
-The outbox is a durable collection of follow-up work saved with a business change. It allows notification processing to resume after a restart.
+The outbox is durable follow-up work saved with a business change. It allows notification processing to resume after a restart.
 
 <img width="700" height="600" alt="image" src="https://github.com/user-attachments/assets/1dc6e91b-c72d-4f61-b336-1a39528dc4ee" />
-
 
 ## Feature Modules
 
@@ -136,10 +136,9 @@ A person may captain one team, play on another, and staff one event.
 
 ## Class Diagram: Accounts, Teams, and Registration
 
-This is a conceptual model. It does not require one implementation class or database collection per box.
+This is a conceptual model. It does not require one implementation class or database table per box.
 
 <img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/fcd1f6c7-e4ec-445b-a587-94c9f7a5a769" />
-
 
 Required constraints include:
 
@@ -153,7 +152,7 @@ Required constraints include:
 - Validation that match registrations belong to the correct tournament.
 - Validation that scheduled courts belong to the correct event.
 
-Mongoose references and `populate()` do not enforce referential integrity.
+Use PostgreSQL foreign keys and unique constraints where applicable, defined through Prisma schema and migrations. Application-level validation is still required for rules that cannot be expressed as database constraints.
 
 ## Critical Business Rules
 
@@ -183,7 +182,7 @@ This behavior requires agreement under [#116](https://github.com/Rally-SOEN490/R
 
 Do not make external service calls or run parallel database operations inside one transaction.
 
-Reference: [Mongoose transaction guidance](https://mongoosejs.com/docs/transactions.html).
+Reference: [Prisma transactions](https://www.prisma.io/docs/orm/prisma-client/queries/transactions).
 
 ### Stable Results
 
@@ -207,7 +206,7 @@ The proposed initial policy credits team matches to the locked tournament roster
 
 Actual appearances require per-match participation records.
 
-Account deletion must remove or redact personal data while preserving anonymized competition history under #42.
+Account deletion must remove or redact personal data while preserving anonymized competition history under [#42](https://github.com/Rally-SOEN490/Rally/issues/42).
 
 ## Authentication and Permissions
 
@@ -225,7 +224,7 @@ Centralize policies such as:
 
 A global captain flag is insufficient: the user must captain the relevant team.
 
-Public event and bracket pages expose public fields only. Other player profiles require login under #48 and remain subject to visibility settings.
+Public event and bracket pages expose public fields only. Other player profiles require login under [#48](https://github.com/Rally-SOEN490/Rally/issues/48) and remain subject to visibility settings.
 
 Private data must also be excluded from search results, SSE messages, logs, and unauthorized image access.
 
@@ -239,7 +238,7 @@ Clients reload authoritative data after reconnecting. Add heartbeats, reconnect 
 
 Private streams require authentication. Do not put Firebase bearer tokens in URLs.
 
-Initially run a bounded outbox processor within the API process. Jobs remain durable in MongoDB and use leases, retries, and delivery deduplication.
+Initially run a bounded outbox processor within the API process. Jobs remain durable in PostgreSQL and use leases, retries, and delivery deduplication.
 
 External email and push delivery cannot be universally guaranteed exactly once.
 
