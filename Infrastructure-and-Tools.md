@@ -34,7 +34,7 @@ Rally's data is mostly records that point at each other. An event holds tourname
 
 ### Mongoose
 
-The API reads and writes MongoDB through Mongoose. MongoDB accepts documents of any shape, so Mongoose schemas are what keep everyone's code writing the same fields with the same types. They also validate documents before saving and resolve references between collections, such as loading the teams in a match.
+The API reads and writes Supabase through Mongoose. Supabase accepts documents of any shape, so Mongoose schemas are what keep everyone's code writing the same fields with the same types. They also validate documents before saving and resolve references between collections, such as loading the teams in a match.
 
 ### Firebase Authentication
 
