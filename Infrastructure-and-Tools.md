@@ -30,7 +30,7 @@ The app is in English and French. We use i18next with react-i18next for the scre
 
 Supabase stores the application data: events, tournaments, teams, rosters, matches and player profiles. The [Budget](Budget) page plans for the Supabase free tier.
 
-Rally's data is mostly records that point at each other. An event holds tournaments, a tournament holds registrations and matches, and player stats come from match results. Compound unique indexes enforce rules like "a team registers once per tournament". MongoDB doesn't check references between collections, so the API checks that a match points at registrations from its own tournament.
+Rally's data is mostly records that point at each other. An event holds tournaments, a tournament holds registrations and matches, and player stats come from match results. Compound unique indexes enforce rules like "a team registers once per tournament". Supabase doesn't check references between collections, so the API checks that a match points at registrations from its own tournament.
 
 ### Mongoose
 
