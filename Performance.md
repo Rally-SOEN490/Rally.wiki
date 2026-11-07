@@ -16,7 +16,7 @@ Our system aims to support **200 concurrent users** while maintaining an average
 
 To achieve our performance goals, we plan to:
 
-- **Database optimization:** Use MongoDB indexes, efficient queries, and pagination to improve data retrieval.
+- **Database optimization:** Use indexes, efficient queries, and pagination to improve data retrieval.
 - **API optimization:** Minimize unnecessary requests and data transfers to reduce response times.
 - **Caching:** Cache frequently accessed information, such as tournament details and public player profiles, to reduce database load.
 - **Background processing:** Handle non-critical tasks, such as notifications and statistics updates, asynchronously.
