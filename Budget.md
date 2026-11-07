@@ -6,7 +6,7 @@ The project will prioritize free-tier and open-source technologies to minimize d
 |---|---|---:|:---:|---:|
 | **Expo / React Native** | Mobile application development | $0 | ✓ | **$0** |
 | **Node.js + TypeScript** | Backend / REST API | $0 | ✓ | **$0** |
-| **MongoDB Atlas** | Database storage | $0–$10/month | ✓ | **$0** |
+| **Supabase (TBD)** | Database storage | $0–$10/month | ✓ | **$0** |
 | **Firebase Authentication** | User authentication | $0 | ✓ | **$0** |
 | **Cloudflare R2** | Profile photo storage | $0–$5/month | ✓ | **$0–$5** |
 | **Cloud Hosting** | Backend / API hosting | $0–$10/month | ✓ | **$0** |
