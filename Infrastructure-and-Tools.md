@@ -28,13 +28,13 @@ The app is in English and French. We use i18next with react-i18next for the scre
 
 ### Supabase
 
-Supabase stores the application data: events, tournaments, teams, rosters, matches and player profiles. The [Budget](Budget) page plans for the Supabase free tier.
+Supabase hosts the PostgreSQL database that stores application data: events, tournaments, teams, rosters, matches and player profiles. The [Budget](Budget) page plans for the Supabase free tier.
 
-Rally's data is mostly records that point at each other. An event holds tournaments, a tournament holds registrations and matches, and player stats come from match results. Compound unique indexes enforce rules like "a team registers once per tournament". Supabase doesn't check references between collections, so the API checks that a match points at registrations from its own tournament.
+Rally's data is mostly related records. An event holds tournaments, a tournament holds registrations and matches, and player stats come from match results. PostgreSQL enforces references between records, as well as rules like "a team registers once per tournament" through foreign keys and compound unique indexes.
 
-### Mongoose
+### Prisma
 
-The API reads and writes Supabase through Mongoose. Supabase accepts documents of any shape, so Mongoose schemas are what keep everyone's code writing the same fields with the same types. They also validate documents before saving and resolve references between collections, such as loading the teams in a match.
+The API reads and writes the PostgreSQL database through Prisma. Prisma provides a typed client based on the database schema, and its migrations keep database changes versioned. Relations in the schema let the API query connected records, such as the teams in a match. Request validation is handled by the API's schemas before data reaches the database.
 
 ### Firebase Authentication
 
@@ -82,7 +82,7 @@ The test libraries are on [Testing plan and continuous integration](Testing-Plan
 
 ### Code quality tools
 
-SonarQube cloud (also known simply as SonarCloud) will be used to ensure consistent code quality by enforcing a certain code coverage threshold. It's Quality Gate feature will be used as a non-ambiguous way to determine if a PR should be merged. If a PR does not have enough test coverage on the new code, it will be prevented from being merged into the main branch.
+SonarQube cloud (also known simply as SonarCloud) will be used to ensure consistent code quality by enforcing a certain code coverage threshold. Its Quality Gate feature will be used as a non-ambiguous way to determine if a PR should be merged. If a PR does not have enough test coverage on the new code, it will be prevented from being merged into the main branch.
 
 ## Hosting
 
