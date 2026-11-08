@@ -121,7 +121,7 @@ This section present the UI mockups corresponding to user stories planned for ea
 
 **Description:** The first step of the tournament creation flow (Setup). The organizer enters the tournament name, location, number of courts, start and end dates and times, registration open and close dates, and a description with the rules. A note says they can publish now and set up pools, playoffs and the schedule once teams have registered.
 
-<img width="211" height="732" alt="Screenshot 2026-11-05 at 9 58 15 PM" src="https://github.com/user-attachments/assets/127c79f6-23ec-4c3f-826d-78d64dd9cb3b" />
+<img width="408" height="731" alt="Screenshot 2026-11-08 at 5 26 17 PM" src="https://github.com/user-attachments/assets/20a79cc9-0d8b-492c-a3b6-fd8c8e467548" />
 
 **Personas:** Marc-Antoine (Organizer) would use this screen to set up a new tournament with its basic details and registration window.
 
@@ -129,7 +129,7 @@ This section present the UI mockups corresponding to user stories planned for ea
 
 **Description:** The second step of the tournament creation flow (Divisions). The organizer adds one or more divisions to the tournament. Each division has its own name, format (such as 6v6), type (co-ed, men or women), level range, maximum number of teams and price per team.
 
-<img width="259" height="656" alt="Screenshot 2026-11-05 at 9 58 32 PM" src="https://github.com/user-attachments/assets/2f76a857-91ca-4c3e-a05f-71abeec06d78" />
+<img width="373" height="486" alt="Screenshot 2026-11-08 at 5 26 35 PM" src="https://github.com/user-attachments/assets/2860dba1-dee9-4e65-92cf-09e4f2169db3" />
 
 **Personas:** Marc-Antoine (Organizer) would use this screen to offer different divisions in one tournament, so teams of different levels and types can register for the one that fits them.
 
@@ -137,11 +137,39 @@ This section present the UI mockups corresponding to user stories planned for ea
 
 **Description:** A confirmation dialog the organizer sees before publishing the schedule. It warns that all registered players will be notified that the schedule is out, and that later changes send a "Schedule updated" notification. The organizer can cancel ("Not yet") or confirm ("Publish").
 
-<img width="257" height="587" alt="Screenshot 2026-11-05 at 9 58 46 PM" src="https://github.com/user-attachments/assets/a1fdcde7-d688-46b9-a061-ca048262cc7d" />
+<img width="387" height="447" alt="Screenshot 2026-11-08 at 5 26 51 PM" src="https://github.com/user-attachments/assets/be90d83a-a942-47c6-8a01-1ebe09bb7194" />
 
 **Personas:** Marc-Antoine (Organizer) would use this screen to confirm the schedule is ready before players are notified, so he avoids publishing by mistake.
+
+### RALLY-68: See the tournaments I organize on my Events Page
+
+**Description:** This is the Events page for an organizer account. It lists the tournaments the organizer manages as cards, each with the date, name, venue, format, a registered-teams bar (such as 10 / 15 teams) and a status tag (for example "Registration open" or "Full – schedule not published"). A "Create tournament" button starts the tournament creation flow, and a "My tournaments" section groups tournaments into Current, Upcoming and Past.
+
+<img width="389" height="517" alt="Screenshot 2026-11-08 at 5 31 37 PM" src="https://github.com/user-attachments/assets/d8e8e047-75f1-47f4-8b4d-8068b71ee5fc" />
+
+**Personas:** Marc-Antoine (Organizer) would use this screen to keep track of the tournaments he runs, see how many teams have registered, and open or create a tournament.
+
+### RALLY-209: See my tournament’s overview page
+
+**Description:** The overview page for one tournament, seen by its organizer. It shows the registration status, the tournament name, format, level and price, and how many teams have registered, with a button to view the registered teams. It also lists the tournament's details (location, date and time, registration dates and number of courts) and the description and rules players see. A Manage section shows the status of Pools, Playoffs and Schedule (Done or Draft) and opens each one. From this page the organizer can edit the tournament, publish the schedule, or cancel the tournament. Cancelling opens a confirmation dialog that explains all registered players will be notified, with an optional message to them.
+**Note:** The cancel tournament dialog is a follow-up of this story and does not have its own user story yet.
+
+<img width="385" height="707" alt="Screenshot 2026-11-08 at 5 32 31 PM" src="https://github.com/user-attachments/assets/aee5ac8a-306c-4e56-9df2-becaf9317f18" />
+<img width="417" height="446" alt="Screenshot 2026-11-08 at 5 33 15 PM" src="https://github.com/user-attachments/assets/47427fa0-78e1-4801-bb01-68d3e33a2b76" />
+
+**Personas:** Marc-Antoine (Organizer) would use this screen to manage a tournament in one place: check its details, see registrations, finish the setup steps, publish the schedule, or cancel it and let players know why.
+
+
+### RALLY-53: See the registered teams & their players
+
+**Description:** Shows the teams registered for a tournament, in order of registration, with the count out of the maximum (for example 10/15). Each team card shows its registration number, team name, number of players and the players' names, with an icon marking the team captain. Spots still open for registration are shown as empty spots.
+
+<img width="228" height="631" alt="Screenshot 2026-11-08 at 5 33 59 PM" src="https://github.com/user-attachments/assets/7846e4b0-7b70-4365-9e98-0e11ae26e485" />
+
+**Personas:** Marc-Antoine (Organizer) would use this screen to see who has signed up, check that teams are complete and know how many spots are left.
+
 
 ### Other mockups 
 **Note:** These mockups were created during Iteration 3 and are not linked to a user story yet, because we are updating the user stories as we go. Comments and links to their user stories will be added in Iteration 4.
 
-<img width="934" height="701" alt="Screenshot 2026-11-05 at 10 00 21 PM" src="https://github.com/user-attachments/assets/e071d100-1d19-4072-803c-26b9904474c0" />
+<img width="672" height="336" alt="Screenshot 2026-11-08 at 5 27 55 PM" src="https://github.com/user-attachments/assets/88ba9d10-b566-42b3-aeb7-e5a1b813a3d3" />
