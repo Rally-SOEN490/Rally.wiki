@@ -1,6 +1,6 @@
 The developement of this software will be paired with extensive testing to achieve product confidence and ensure quality. Automated tests will run continuously in our developement pipeline to make sure the code pushed by the developers are up to standards. Unit tests will cover the code at the deepest level while a combination of other more complicated types will be in charge of the software at a wider scope. Each epic features will contain a test plan documenting a list of tests needed to be done. Unit tests will not be included in these test plans due to the sheer volume of them. The test plans are mostly designed for other testing strategies such as performance, integration testing, end-to-end, etc.
 
-# (Update)
+## (Update)
 Following a major epic reformat during the iterations of release 1, we decided to no longer include one test plan for every epic. We realized that many epics share common elements and documenting them in different test plans would both be redundant and hard to track. Instead, we will create a test plan for each release that will constantly be updated with new tests.
 
 # Unit Testing
