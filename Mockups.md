@@ -78,6 +78,36 @@ This section present the UI mockups corresponding to user stories planned for ea
 
 **Personas:** Marc-Antoine (Organizer), Sophie (Team Captain), Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use these screens to keep their account secure and reachable.
 
+### RALLY-23: Add interest labels to my profile
+**Description:** Lets a player choose their interests from their profile. A sheet groups the options into play formats (such as Indoor 6s, Beach 2s), positions (such as Setter, Libero), clubs and other preferences (such as Co-ed, Tournaments, Open gym). The player can select any number of options in each group. The chosen interests are saved to the profile and help others find players who match them.
+
+<img width="518" height="527" alt="Screenshot 2026-11-10 at 7 23 02 PM" src="https://github.com/user-attachments/assets/e7d85f5a-29d8-4f2b-a75f-b823cd88dcbf" />
+
+**Personas:** Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use this screen to say which formats, positions and clubs they like, so teams and tournaments suit them. Sophie (Team Captain) would see these interests when looking for players for her team.
+
+### RALLY-24: Link Facebook & Instagram
+**Description:** Lets a player connect their Facebook and Instagram accounts to their profile. The two icons under the player's name are the entry point. An unconnected icon is faded and takes the player to Settings, where they add the link. Once a link is connected, tapping its icon opens that Facebook or Instagram profile.
+
+<img width="470" height="676" alt="Screenshot 2026-11-10 at 8 03 54 PM" src="https://github.com/user-attachments/assets/af9f3094-6778-4c74-9ddb-bf53d1822337" />
+
+**Personas:** Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use this to let others find and follow them outside the app. Sophie (Team Captain) and Marc-Antoine (Organizer) would tap the icons on a player's profile to learn more about them before inviting them.
+
+### RALLY-25: Mark myself as looking for a team 
+
+**Description:** Lets a player mark themselves as looking for a team with a switch on their profile. Turning it on shows a "Looking for a team" tag under the player's name, and captains see this badge on the profile. Turning it off removes the tag. The change is saved right away.
+
+<img width="732" height="544" alt="Screenshot 2026-11-10 at 7 23 38 PM" src="https://github.com/user-attachments/assets/c8b198f6-5642-46b8-8257-81d75f2654ad" />
+
+**Personas:** Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use this switch to let team captains know they are open to joining a team. Sophie (Team Captain) would see the tag to find players who want to join.
+
+### RALLY-27: Add a profile bio or status message
+**Description:** Lets a player write a short bio or status message that appears in a "Your thought" bubble above their profile picture. Tapping the bubble opens an editor to write or change it, and an empty bio shows the "Your thought" prompt. The profile picture shown beside it also appears on the You tab.
+
+<img width="519" height="522" alt="Screenshot 2026-11-10 at 7 57 27 PM" src="https://github.com/user-attachments/assets/6e61dd5f-1143-4fa7-a3c9-022d5d25cc59" />
+
+**Personas:** Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use this to introduce themselves and say what they are looking for. Sophie (Team Captain) and Marc-Antoine (Organizer) would read it on a player's profile to get a sense of who they are.
+
+
 ### RALLY-111: Search Page Toggle
 **Description:** Allows users to switch the Search page between Tournaments and Players. The search bar placeholder and the results list change with the toggle, and text search filters the selected list by name.
 
@@ -99,20 +129,6 @@ This section present the UI mockups corresponding to user stories planned for ea
 
 **Personas:** Sophie (Team Captain) and Marc-Antoine (Organizer) would use this screen to find players to invite to their team. Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use it to find people to play with.
 
-### RALLY-23: Add interest labels to my profile
-**Description:** Lets a player choose their interests from their profile. A sheet groups the options into play formats (such as Indoor 6s, Beach 2s), positions (such as Setter, Libero), clubs and other preferences (such as Co-ed, Tournaments, Open gym). The player can select any number of options in each group. The chosen interests are saved to the profile and help others find players who match them.
-
-<img width="518" height="527" alt="Screenshot 2026-11-10 at 7 23 02 PM" src="https://github.com/user-attachments/assets/e7d85f5a-29d8-4f2b-a75f-b823cd88dcbf" />
-
-**Personas:** Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use this screen to say which formats, positions and clubs they like, so teams and tournaments suit them. Sophie (Team Captain) would see these interests when looking for players for her team.
-
-### RALLY-25: Mark myself as looking for a team 
-
-**Description:** Lets a player mark themselves as looking for a team with a switch on their profile. Turning it on shows a "Looking for a team" tag under the player's name, and captains see this badge on the profile. Turning it off removes the tag. The change is saved right away.
-
-<img width="732" height="544" alt="Screenshot 2026-11-10 at 7 23 38 PM" src="https://github.com/user-attachments/assets/c8b198f6-5642-46b8-8257-81d75f2654ad" />
-
-**Personas:** Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use this switch to let team captains know they are open to joining a team. Sophie (Team Captain) would see the tag to find players who want to join.
 
 ### RALLY-174: See profile badges on player profiles
 **Description:** Shows the badges a player has chosen on their profile, so other players can see them. The Awards screen lists all of a player's earned and locked awards, each with its tier and a progress bar, and lets the player choose up to 4 earned awards to show on their profile.
@@ -120,6 +136,7 @@ This section present the UI mockups corresponding to user stories planned for ea
 <img width="508" height="512" alt="Screenshot 2026-11-10 at 7 24 48 PM" src="https://github.com/user-attachments/assets/0b41ea23-fc12-407b-b93c-180c5e1a8050" />
 
 **Personas:** Sophie (Team Captain) and Marc-Antoine (Organizer) would look at a player's badges to judge their experience before inviting them to a team or tournament. Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use the Awards screen to track their progress and pick the badges they want others to see.
+
 
 ## Iteration 3 Mockups
 **Note:** For RALLY-112 and RALLY-115, the filtering mockups were added to the Iteration 2 mockups. The cards, search and sort are described in Iteration 2 above. This section only shows what's new: filtering.
@@ -195,4 +212,4 @@ This section present the UI mockups corresponding to user stories planned for ea
 <img width="672" height="336" alt="Screenshot 2026-11-08 at 5 27 55 PM" src="https://github.com/user-attachments/assets/88ba9d10-b566-42b3-aeb7-e5a1b813a3d3" />
 
 
-## Iteration 4/Relase 1 Mockups
+## Iteration 4/Release 1 Mockups
