@@ -92,13 +92,34 @@ This section present the UI mockups corresponding to user stories planned for ea
 
 **Personas:** Sophie (Team Captain) and Marc-Antoine (Organizer) would use this screen to find and register for tournaments that fit their team. Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use it to find a tournament that suits their level.
 
-
 ### RALLY-115: Browse Players
 **Description:** Shows players as summary cards that can be searched. Each card shows the player's name, an overview of matches, wins and events, and an "Interested in" row of tags (such as level and position), with View profile and Message buttons.
 
 <img width="538" height="626" alt="Screenshot 2026-11-04 at 7 57 29 PM" src="https://github.com/user-attachments/assets/a6f50785-a839-4e17-9655-3e93cbb234fa" />
 
 **Personas:** Sophie (Team Captain) and Marc-Antoine (Organizer) would use this screen to find players to invite to their team. Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use it to find people to play with.
+
+### RALLY-23: Add interest labels to my profile
+**Description:** Lets a player choose their interests from their profile. A sheet groups the options into play formats (such as Indoor 6s, Beach 2s), positions (such as Setter, Libero), clubs and other preferences (such as Co-ed, Tournaments, Open gym). The player can select any number of options in each group. The chosen interests are saved to the profile and help others find players who match them.
+
+<img width="518" height="527" alt="Screenshot 2026-11-10 at 7 23 02 PM" src="https://github.com/user-attachments/assets/e7d85f5a-29d8-4f2b-a75f-b823cd88dcbf" />
+
+**Personas:** Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use this screen to say which formats, positions and clubs they like, so teams and tournaments suit them. Sophie (Team Captain) would see these interests when looking for players for her team.
+
+### RALLY-25: Mark myself as looking for a team 
+
+**Description:** Lets a player mark themselves as looking for a team with a switch on their profile. Turning it on shows a "Looking for a team" tag under the player's name, and captains see this badge on the profile. Turning it off removes the tag. The change is saved right away.
+
+<img width="732" height="544" alt="Screenshot 2026-11-10 at 7 23 38 PM" src="https://github.com/user-attachments/assets/c8b198f6-5642-46b8-8257-81d75f2654ad" />
+
+**Personas:** Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use this switch to let team captains know they are open to joining a team. Sophie (Team Captain) would see the tag to find players who want to join.
+
+### RALLY-174: See profile badges on player profiles
+**Description:** Shows the badges a player has chosen on their profile, so other players can see them. The Awards screen lists all of a player's earned and locked awards, each with its tier and a progress bar, and lets the player choose up to 4 earned awards to show on their profile.
+
+<img width="508" height="512" alt="Screenshot 2026-11-10 at 7 24 48 PM" src="https://github.com/user-attachments/assets/0b41ea23-fc12-407b-b93c-180c5e1a8050" />
+
+**Personas:** Sophie (Team Captain) and Marc-Antoine (Organizer) would look at a player's badges to judge their experience before inviting them to a team or tournament. Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use the Awards screen to track their progress and pick the badges they want others to see.
 
 ## Iteration 3 Mockups
 **Note:** For RALLY-112 and RALLY-115, the filtering mockups were added to the Iteration 2 mockups. The cards, search and sort are described in Iteration 2 above. This section only shows what's new.
@@ -168,8 +189,10 @@ This section present the UI mockups corresponding to user stories planned for ea
 
 **Personas:** Marc-Antoine (Organizer) would use this screen to see who has signed up, check that teams are complete and know how many spots are left.
 
-
 ### Other mockups 
 **Note:** These mockups were created during Iteration 3 and are not linked to a user story yet, because we are updating the user stories as we go. Comments and links to their user stories will be added in Iteration 4.
 
 <img width="672" height="336" alt="Screenshot 2026-11-08 at 5 27 55 PM" src="https://github.com/user-attachments/assets/88ba9d10-b566-42b3-aeb7-e5a1b813a3d3" />
+
+
+## Iteration 4/Relase 1 Mockups
