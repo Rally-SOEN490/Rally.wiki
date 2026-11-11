@@ -122,7 +122,7 @@ This section present the UI mockups corresponding to user stories planned for ea
 **Personas:** Sophie (Team Captain) and Marc-Antoine (Organizer) would look at a player's badges to judge their experience before inviting them to a team or tournament. Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use the Awards screen to track their progress and pick the badges they want others to see.
 
 ## Iteration 3 Mockups
-**Note:** For RALLY-112 and RALLY-115, the filtering mockups were added to the Iteration 2 mockups. The cards, search and sort are described in Iteration 2 above. This section only shows what's new.
+**Note:** For RALLY-112 and RALLY-115, the filtering mockups were added to the Iteration 2 mockups. The cards, search and sort are described in Iteration 2 above. This section only shows what's new: filtering.
 
 ### RALLY-112: Browse Tournaments
 **Description:** A filter sheet opens from the filter button. Tournaments can be filtered by date, format, level, surface and team size, venue, price per team and spots available. Applied filters show as removable chips with a Clear All link, and a badge on the filter button shows how many are active.
