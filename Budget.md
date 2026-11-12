@@ -6,7 +6,7 @@ The project will prioritize free-tier and open-source technologies to minimize d
 |---|---|---:|:---:|---:|
 | **Expo / React Native** | Mobile application development | $0 | ✓ | **$0** |
 | **Node.js + TypeScript** | Backend / REST API | $0 | ✓ | **$0** |
-| **Supabase (TBD)** | Database storage | $0–$10/month | ✓ | **$0** |
+| **Supabase PostgreSQL (planned)** | Database storage accessed through Prisma | $0–$10/month | ✓ | **$0** |
 | **Firebase Authentication** | User authentication | $0 | ✓ | **$0** |
 | **Cloudflare R2** | Profile photo storage | $0–$5/month | ✓ | **$0–$5** |
 | **Cloud Hosting** | Backend / API hosting | $0–$10/month | ✓ | **$0** |
@@ -17,8 +17,10 @@ The project will prioritize free-tier and open-source technologies to minimize d
 
 - The project will use **free tiers wherever possible**.
 - **Expo / React Native** and **Node.js / TypeScript** are open-source technologies with no licensing costs.
-- **Supabase** and **Firebase Authentication** will initially use their available free tiers.
+- **Supabase PostgreSQL** and **Firebase Authentication** are planned to use their available free tiers; hosting and costs remain planning assumptions. The API accesses PostgreSQL through **Prisma**.
 - **Cloudflare R2** will use the free tier initially for profile photo storage, with costs only if usage increases.
 - A free-tier cloud hosting provider will be used for the backend where possible.
 - A custom domain is **optional** and will only be purchased if required.
 - The project is expected to remain within the approximately **$200 project budget**.
+
+AI-use acknowledgment: Codex aligned database terminology with PostgreSQL/Prisma for #185.
