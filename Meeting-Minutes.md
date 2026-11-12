@@ -210,3 +210,59 @@ The team discussed the previous iteration and identified areas for improvement i
 | Create **Test Plan** for each epic & code quality report| Haichuan | **November 3rd, 2026**|
 
 
+## Meeting #8 — Release Planning
+
+**Date:** November 7, 2026  
+**Note Taker:** Emily Ng
+
+### Attendance
+
+| Status | Members |
+|---|---|
+| **Present** | Hoang Vu, Emily, My Linh, Francois, Vincent, Haichuan, Ayman, Victor, Botao, Madison |
+| **Absent** |  |
+
+### Discussion
+
+The team went over the plan for the release (due **November 17, 2026**), assigned tasks, and agreed that the upcoming iteration will focus mostly on **maintenance and documentation**.
+
+- **Coding Priorities:** Finish the remaining coding by the weekend. Tournament/Organizer user stories have priority, since teams cannot be created without a tournament to join.
+  - Tournament/Organizer: RALLY-51, RALLY-68, RALLY-209, RALLY-225 (RALLY-226 is done)
+  - Team/Player: RALLY-26, RALLY-36, RALLY-46, RALLY-38
+  - Organizer: RALLY-53 (registered teams and players, with option to modify participating teams)
+- **Maintenance & Documentation:** Once coding is done, shift focus to refactoring, SonarQube issues, updating the Wiki, and refining documentation before presentation and recording.
+- **Code Review:** Everyone must participate in code review with more technical PR comments, as the Prof and TA will be checking participation.
+- **Traceability:** Every user story should have the correct feature label, story points, ideal time estimate, risk, and customer signoff. Create a release git tag so we can return to this version.
+- **Personal Contributions & LLL:** Each member must describe their personal contribution to each iteration and release, and complete their Lifelong Learning Log.
+- **Release Presentation:** Maximum 20 minutes, including a 5-minute product demo and a 5-minute code walkthrough, both focused on substantial engineering work. Slides were split based on who wrote the corresponding Wiki section or has the most knowledge of the topic.
+
+### Action Items
+
+| Action Item | Assigned To | Deadline |
+|---|---|---|
+| Code tournament features and distribute small tickets so everyone pushes code | Hoang Vu | **November 9, 2026** |
+| Plan the backlog for Iterations 4, 5, 6 and Release 2 | Hoang Vu, Francois | — |
+| User story check | Emily | — |
+| Refactoring | Emily | — |
+| Update **Mockups** in the Wiki and add comments | My Linh | — |
+| Fix medium-risk **SonarQube** issues | Francois | — |
+| Video editing | Victor | — |
+| Rubric and everything test-related | Haichuan | — |
+| Update the **Wiki** and make sure everything is correct | Ayman, Madison | — |
+| Retro for Iterations 1, 2 and 3 | Botao | — |
+| Grading scheme check | Botao | — |
+| Code quality doc | Vincent | — |
+| Next iteration mockups | My Linh, Hoang Vu, Emily, Francois | — |
+| Complete the **Lifelong Learning Log** | Everyone | — |
+| Thorough PR reviews | Everyone | Ongoing |
+| Slide 3: Description of problem and domain; Slide 6: Deployment and user feedback | Vincent | **November 12, 2026** |
+| Slide 4: Major features | Hoang Vu | **November 12, 2026** |
+| Slide 7: Planning and project board; Slide 17: README and other documentation | Emily | **November 12, 2026** |
+| Slide 8: UX and mockups; Slide 15: Engineering tools | Botao | **November 12, 2026** |
+| Slide 9: Economics evaluation; Slide 14: Justification for frameworks and libraries | Francois | **November 12, 2026** |
+| Slide 10: Societal risks and mitigations; Slide 11: Equity and diversity | My Linh | **November 12, 2026** |
+| Slide 12: Planning and cost | Madison | **November 12, 2026** |
+| Slide 13: Architecture and domain diagrams | Victor | **November 12, 2026** |
+| Slide 16: Testing and validation | Haichuan | **November 12, 2026** |
+| Slides 18–20: Code walkthrough, top 5 files, top 5 tests | Ayman | **November 12, 2026** |
+
