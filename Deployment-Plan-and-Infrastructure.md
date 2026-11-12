@@ -6,7 +6,7 @@
 | --- | --- |
 | Expo web application | Render Static Site |
 | Fastify API and initial job processor | Paid, continuously running Render Web Service |
-| Application database | Supabase |
+| Application database | PostgreSQL through Prisma, with Supabase as the proposed host |
 | Authentication | Firebase Authentication |
 | Photos and logos | Cloudflare R2 |
 | Application emails | Resend |
@@ -41,7 +41,7 @@ The instance size remains provisional until load testing demonstrates that it me
 
 | Environment | Purpose | Data and isolation |
 | --- | --- | --- |
-| Local development | Feature development and automated tests | Synthetic data, suitable Firebase emulation, and a transaction-capable Supabase replica set |
+| Local development | Feature development and automated tests | Synthetic data, suitable Firebase emulation, and a local PostgreSQL database with Prisma migrations |
 | Staging | Integration testing, demonstrations, stakeholder signoff, and friends/family testing | Separate credentials, Firebase project, database, and storage bucket |
 | Production/pilot | Controlled alpha, beta, and eventual general release | Real data, restricted administration, backups, monitoring, and release controls |
 
@@ -53,7 +53,7 @@ Staging must not send test notifications to production users.
 
 This diagram represents one environment. Staging and production use separate instances of the relevant resources.
 
-<img width="2648" height="500" alt="image" src="https://github.com/user-attachments/assets/0ab4ce02-3276-458c-8c4e-5625b454b6e5" />
+<img width="1391" height="521" alt="deployment" src="https://github.com/user-attachments/assets/7ec13999-50b5-4a5c-a07a-c1b0fc59d9fa" />
 
 ## Deployment Prerequisites
 
@@ -67,7 +67,7 @@ Before the first shared deployment:
 6. Version database migrations, data transformations, and indexes.
 7. Create synthetic demonstration data.
 8. Document backup and restoration procedures.
-9. Verify deep links into event and tournament pages.
+9. Verify deep links into tournament and division views.
 10. Test SSE reconnection through the actual hosting configuration.
 
 Use an Expo export mode appropriate to the routing strategy and configure hosting rewrites accordingly.
@@ -78,15 +78,14 @@ Uploads belong in R2, not the API server's local filesystem. Keep unvalidated up
 
 ## Continuous Integration
 
-Extend the existing repository-file check to include:
+Current workflows check repository files and naming conventions, lint and format the app/API, build the web app, check API types, run tests with coverage, and submit SonarCloud analysis.
 
-- Formatting, linting, and TypeScript checks.
+As competition features are implemented, expand coverage for:
+
 - Domain tests for tournament rules.
 - API integration tests, including denied permissions.
 - Database transaction and migration tests.
-- Frontend component tests.
 - Critical browser workflows.
-- Production builds.
 
 Use React Native Testing Library for components, consistent with the existing testing page.
 
@@ -122,7 +121,7 @@ Prefer backward-compatible changes:
 4. Verify the result.
 5. Remove obsolete structures in a later release.
 
-Do not change production collections or indexes manually without a recorded migration.
+Apply PostgreSQL table, constraint and index changes through recorded Prisma/SQL migrations; do not change them manually in production.
 
 For an application failure, redeploy the previous compatible API image and frontend artifact.
 
@@ -144,7 +143,7 @@ Suggested tester counts below are planning assumptions, not existing commitments
 | Beta | Wider invitation-only group | Alpha blockers resolved; load target met; notifications, moderation, and support ready | Stable use across agreed pilot events and reviewed feedback |
 | Full release | General community, if readiness criteria are met | Stakeholder approval, operational owner, sustainable funding, policy review, and completed release scope | Handover and documented release decision |
 
-Add actual dates after the team and stakeholder agree on the iteration schedule.
+Release dates follow the iteration schedule agreed by the team and stakeholder.
 
 A stable beta with a complete handover plan is a valid project outcome. General release remains conditional.
 
@@ -155,7 +154,7 @@ A stable beta with a complete handover plan is a valid project outcome. General 
 | 1 | Confirm domain policies, permissions, architecture, and budget assumptions | #168, #178–#186 |
 | 2 | Scaffold Expo/Fastify, shared contracts, local setup, CI, and staging | #169–#173 |
 | 3 | Prove capacity handling, roster history, brackets, and score correction | #74–#75, #101–#103, #115–#122, #175 |
-| 4 | Deliver complete registration and tournament-management workflows | Accounts, Teams, Events, Brackets, Results |
+| 4 | Deliver complete registration and tournament-management workflows | Accounts, Teams, Tournaments/Divisions, Brackets, Results |
 | 5 | Complete remaining committed community capabilities | Statistics, awards, discovery, messaging, notification channels, moderation, languages |
 | 6 | Run alpha/beta, performance tests, recovery tests, and handover | #174, #176, #189–#191 |
 
@@ -198,7 +197,7 @@ Keep the load-testing approach aligned with the current Wiki, which identifies L
 - Corrections after playoff generation.
 - Name-only roster claims and duplicate claim attempts.
 - Team roster changes without rewriting history.
-- Unauthorized access to another team or event.
+- Unauthorized access to another team or tournament.
 - Reconnection after a dropped live-update stream.
 - Retries after notification-provider failure.
 - Shared-court conflicts and reffing assignments.
@@ -320,7 +319,7 @@ Assign a release owner and a second reviewer.
 
 ## Deployment and Release Record
 
-No release is recorded as completed by this proposal.
+Release completion is recorded after the readiness checks and release decision.
 
 | Version | Date/time | Audience/environment | Commit/artifacts | Changes and issues | Validation | Signoff | Outcome/rollback |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -350,4 +349,4 @@ Before general release or project completion, provide:
 
 ## AI-use acknowledgment
 
-Codex helped draft and organize this deployment plan using Rally’s issues and Wiki.
+Codex helped draft and organize this deployment plan using Rally’s issues and Wiki, and aligned the PostgreSQL/Prisma diagram and domain terminology for #185.
