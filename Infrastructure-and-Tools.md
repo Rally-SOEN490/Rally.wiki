@@ -18,23 +18,23 @@ The app and the backend are both written in TypeScript. With one language, anyon
 
 The backend API runs on Node.js, so it uses the same language and npm packages as the app. The web framework on top of it is Fastify.
 
-Every Fastify route checks the request against a schema before our code runs. A score with a missing set never reaches the scoring code. With Fastify's Zod plugin, the app's forms can reuse the same schemas. Each feature can live in its own plugin, so several people can work on the API at once without editing the same files. Fastify's `inject()` runs a route inside a test without starting a server. We also looked at Express 5, which more people know, but validation, logging and types would all be add-ons there.
+Fastify routes use JSON schemas for request validation, with business rules enforced by application services. Feature plugins let the team organize the API into modules. Fastify's `inject()` tests routes without starting a server. Express was considered, but Fastify provides integrated schema validation, structured logging and TypeScript support.
 
 ### i18next
 
-The app is in English and French. We use i18next with react-i18next for the screens, and expo-localization to start in the device's language. Every UI string goes in a translation file from the first screen. i18next handles French plural rules, and the API can use the same library to translate notification emails.
+English and French localization is planned with i18next and react-i18next. Translation files will centralize interface text, with expo-localization supplying the initial device language. The localization runtime is not yet integrated.
 
 ## Data and accounts
 
-### Supabase
+### PostgreSQL and Supabase
 
-Supabase hosts the PostgreSQL database that stores application data: events, tournaments, teams, rosters, matches and player profiles. The [Budget](Budget) page plans for the Supabase free tier.
+The API stores application data in PostgreSQL through Prisma. Supabase is the planned managed PostgreSQL host; local development uses PostgreSQL in Docker. Current tables cover accounts, tournaments, divisions, teams and memberships; pool and playoff data is planned. The [Budget](Budget) page plans for the Supabase free tier.
 
-Rally's data is mostly related records. An event holds tournaments, a tournament holds registrations and matches, and player stats come from match results. PostgreSQL enforces references between records, as well as rules like "a team registers once per tournament" through foreign keys and compound unique indexes.
+Rally's data is mostly related records. A tournament contains divisions, and each team registers in one division. Pools and playoffs will belong to a division. Player statistics will derive from accepted match results. PostgreSQL enforces references between records, as well as rules like "a player belongs to at most one team per tournament" through foreign keys and compound unique indexes.
 
 ### Prisma
 
-The API reads and writes the PostgreSQL database through Prisma. Prisma provides a typed client based on the database schema, and its migrations keep database changes versioned. Relations in the schema let the API query connected records, such as the teams in a match. Request validation is handled by the API's schemas before data reaches the database.
+The API reads and writes the PostgreSQL database through Prisma. Prisma provides a typed client based on the database schema, and its migrations keep database changes versioned. Relations in the schema let the API query connected records, such as teams within a division. Request validation is handled by the API's schemas before data reaches the database.
 
 ### Firebase Authentication
 
@@ -44,17 +44,13 @@ The app signs in with Firebase and sends the Firebase ID token with each request
 
 ### Cloudflare R2
 
-Profile photos and team logos go in Cloudflare R2. The free tier has 10 GB of storage and charges nothing for downloads, which matters because profile and team pages load images on every visit. To upload, the app asks our API, the API checks permission and returns a signed upload URL, and the app sends the file straight to R2. Photos never pass through our server.
-
-R2 needs a card on file even on the free tier. We still preferred it to Firebase Storage, which has required the paid Blaze plan since February 2026.
+Profile photos are stored in Cloudflare R2. The client uploads through the API, which checks authorization, file type and size before writing to R2. The API supplies signed URLs for reading private images. Team-logo support is planned. This keeps storage credentials and upload validation on the server, at the cost of routing upload traffic through the API.
 
 ## Services
 
 ### Server-sent events for live updates
 
-Pools, the schedule, the bracket and standings refresh on their own when a score is saved. The API pushes these updates with server-sent events. Updates only go from the server to viewers, so we don't need two-way WebSockets. Browsers support server-sent events natively and reconnect on their own, and new-message alerts can use the same connection. The iOS and Android builds will need the `react-native-sse` package.
-
-Because the API holds these connections open, it has to run on a server that stays up.
+SSE is planned for pool, schedule, bracket and standings updates. REST handles writes, while a persistent server-to-client connection announces changed resources. This is simpler than bidirectional WebSockets for the planned update flow. Native builds will need a compatible SSE client. The hosting plan must support long-lived connections and reconnection.
 
 ### Resend
 
@@ -70,7 +66,7 @@ The code, issues, milestones, labels and [project board](https://github.com/orgs
 
 ### GitHub Actions
 
-GitHub Actions runs on every push and pull request. Today it only checks that the required repository files exist. Lint, tests and the build get added once the app is set up. How we test is on [Testing plan and continuous integration](Testing-Plan-and-Continuous-Integration).
+GitHub Actions checks required files and naming conventions, runs app/API lint and formatting checks, builds the web app, runs app and API tests with coverage, checks API types, and sends analysis to SonarCloud. The [testing plan](Testing-Plan-and-Continuous-Integration) describes the broader validation strategy.
 
 ### GitHub Wiki
 
@@ -78,14 +74,14 @@ The wiki holds the documentation pages the course asks for, including this one.
 
 ### Testing tools
 
-The test libraries are on [Testing plan and continuous integration](Testing-Plan-and-Continuous-Integration) and the load-testing tools are on [Performance](Performance). Both pages list candidates, and this page will name the ones we pick.
+The API uses Vitest; the app uses Jest and React Native Testing Library. Locust is planned for the load targets on [Performance](Performance).
 
 ### Code quality tools
 
-SonarQube cloud (also known simply as SonarCloud) will be used to ensure consistent code quality by enforcing a certain code coverage threshold. Its Quality Gate feature will be used as a non-ambiguous way to determine if a PR should be merged. If a PR does not have enough test coverage on the new code, it will be prevented from being merged into the main branch.
+The repository runs SonarCloud analysis with coverage reports from the app and API tests. Its quality gate supports code-quality review; merge restrictions depend on the configured branch-protection rules.
 
 ## Hosting
 
-Hosting for the web build and the API is covered on the deployment plan page. The API keeps live-update connections open, so it can't run on serverless functions or on a host that sleeps when idle.
+Hosting for the web build and the API is covered on the deployment plan page. The planned SSE support requires hosting that supports long-lived connections; an always-on API avoids idle wake-up delays during tournaments.
 
-AI use: The tool choices were made by the team. Claude Code researched options and pricing, and helped draft the page.
+AI use: The tool choices were made by the team. Claude Code researched options and pricing, and helped draft the page. Codex aligned PostgreSQL/Prisma and tournament/division wording for #185.
