@@ -197,7 +197,6 @@ This section present the UI mockups corresponding to user stories planned for ea
 
 **Personas:** Marc-Antoine (Organizer) would use this screen to manage a tournament in one place: check its details, see registrations, finish the setup steps, publish the schedule, or cancel it and let players know why.
 
-
 ### RALLY-53: See the registered teams & their players
 
 **Description:** Shows the teams registered for a tournament, in order of registration, with the count out of the maximum (for example 10/15). Each team card shows its registration number, team name, number of players and the players' names, with an icon marking the team captain. Spots still open for registration are shown as empty spots.
@@ -213,3 +212,32 @@ This section present the UI mockups corresponding to user stories planned for ea
 
 
 ## Iteration 4/Release 1 Mockups
+
+### RALLY-140: Apply to become an organizer
+
+**Description:** This user story lets the user request organizer access from Settings, by describing the tournaments they run and sending the request for a Rally reviewer to answer.
+
+<img width="872" height="581" alt="Screenshot 2026-11-12 at 10 44 05 PM" src="https://github.com/user-attachments/assets/3bbb10a9-7976-45cd-9a20-ee537ae75c85" />
+<img width="563" height="573" alt="Screenshot 2026-11-12 at 10 44 17 PM" src="https://github.com/user-attachments/assets/1470f31e-9024-4e56-9b32-c4f7c947f5f6" />
+
+**Personas:** Marc-Antoine (Organizer) would use this to get organizer access and start creating tournaments. Sophie (Team Captain) and Jordan (Aspiring Player) would use it if they also want to run their own events.
+
+### RALLY-225: See a tournament
+
+**Description:** This lets the user see a tournament's details, such as the date, venue, price and how many teams have signed up, and sign up once sign-ups are open.
+
+<img width="775" height="456" alt="Screenshot 2026-11-12 at 10 45 54 PM" src="https://github.com/user-attachments/assets/f6fd06c4-28ba-47b7-9cd6-e4bbfd244f2c" />
+
+**Personas:** Sophie (Team Captain), Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use this page to check the details of a tournament and see whether they can still sign up. Marc-Antoine (Organizer) would see the page the way players see it.
+
+
+### RALLY-36: Create a team
+
+**Description:** This lets the user sign up for a tournament by creating a team, choosing a division and a team name, and becoming its captain.
+
+<img width="876" height="446" alt="Screenshot 2026-11-12 at 10 45 16 PM" src="https://github.com/user-attachments/assets/336d6fe8-0e06-4a48-91d9-cca050eee977" />
+<img width="326" height="445" alt="Screenshot 2026-11-12 at 10 45 39 PM" src="https://github.com/user-attachments/assets/6f8f2a13-76b2-419b-9ad8-4d9f3fd7ccc1" />
+
+
+**Personas:** Sophie (Team Captain) would use this to create her team and register it for a tournament. Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use it to start a team and sign up when they want to play in a tournament.
+
