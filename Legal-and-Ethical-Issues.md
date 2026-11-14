@@ -1,6 +1,6 @@
 # Legal and Ethical Issues
 
-**Privacy and personal data (including minors):** Rally collects only the data it needs and requires explicit consent through unticked checkboxes, and it handles personal data in line with applicable privacy laws. Users must be 14 or older, profiles of users under 18 are private by default, and organizer accounts require users to be 18 or older and be approved by an administrator. Users can view, correct, and delete their data. See the User Consent and EULA.
+**Privacy and personal data (including minors):** Rally collects only the data it needs and requires explicit consent through unticked checkboxes, and it handles personal data in line with applicable privacy laws. Users must be 14 or older, and organizer accounts must be approved by an administrator. Users can view, correct, and delete their data. See the User Consent and EULA.
 
 **Liability for scoring or bracket errors:** Covered in the Risks section. The software license and the EULA disclaim warranties and limit liability. Organizers can override results, overrides are logged and marked, and organizers have the final say in disputes.
 
