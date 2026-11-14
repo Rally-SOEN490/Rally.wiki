@@ -4,7 +4,7 @@ This page contains the proposed consent and license agreement that will be prese
 
 When you create an account, we ask for your consent to collect and use your information as described below.
 
-**What we collect:** Your name, email address, date of birth, profile picture, volleyball position, skill level, playing experience, tournament preferences, and player statistics. We collect only what Rally needs to work.
+**What we collect:** Your name, email address, age (14 or older), profile picture, volleyball position, skill level, playing experience, tournament preferences, and player statistics. We collect only what Rally needs to work.
 
 **How we use it:** To run your profile, register you for tournaments, help you form and join teams, support team and tournament discovery, and track statistics. We use your date of birth only to check your age. It is not shown on your profile.
 
