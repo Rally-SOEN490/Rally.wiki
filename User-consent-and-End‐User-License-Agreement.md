@@ -12,7 +12,7 @@ When you create an account, we ask for your consent to collect and use your info
 
 **Protection:** We don't sell your information. We share it only with service providers we need to run Rally, and we store it securely.
 
-**Age:** You must be at least 14 to create an account, and at least 18 to organize tournaments. If you are under 18, your profile is private by default. We may suspend or delete accounts with false age information.
+**Age:** You must be at least 14 to create an account, and be approved by an administrator to organize tournaments. We may suspend or delete accounts with false age information.
 
 **Withdrawing and deleting:** You can view, correct, export, or delete your information in your account settings. To withdraw consent or request a correction you can't make yourself, use the "Report or contact us" form in the app or email rally@gmail.com. If you delete your account, we remove your profile and personal information. Match results stay in tournament records so other players' results remain accurate. They are no longer linked to your account and show as "Deleted player," though people who played with you may still recognize them.
 
