@@ -44,7 +44,7 @@ By ticking the agreement box, you agree to this Agreement. It works together wit
 **10. Changes.** We may update this Agreement or the Consent Notice and will notify you of material changes. If a change affects how we use your information, we'll ask for your consent again where required.
 
 
-**Sign-up checkboxes**
+**End-user License Agreement checkboxes**
 
 ☐ I have read and agree to the [End-User License Agreement]. (required)
 
