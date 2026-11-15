@@ -266,3 +266,30 @@ The team went over the plan for the release (due **November 17, 2026**), assigne
 | Slide 16: Testing and validation | Haichuan | **November 12, 2026** |
 | Slides 18–20: Code walkthrough, top 5 files, top 5 tests | Ayman | **November 12, 2026** |
 
+
+## Meeting #9
+
+**Date:** November 11, 2026  
+**Note Taker:** My Linh Tang
+
+### Attendance
+
+| Status | Members |
+|---|---|
+| **Present** | My Linh, Francois, Vincent, Ayman, Botao|
+| **Absent** | Madison, Hoang Vu, Emily, Victor, Haichuan,|
+
+### Discussion
+
+Short check-in on the progress of Release 1 and what is left to do, following the release planning in Meeting #8.
+
+- **Progress Update:** Went over how Release 1 is going and what remains to be completed.
+- **Release Readiness:** Made sure everything is ready for Release 1.
+- **Cleanup:** Little walkthrough of the updated backlog, user stories, wiki and related documentation.
+
+### Action Items
+
+| Action Item | Assigned To | Deadline |
+|---|---|---|
+| Finish the remaining work for Release 1 | Everyone | **November 17, 2026** |
+
