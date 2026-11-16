@@ -1,7 +1,7 @@
-# Rally: Project Overview
+# Rally: Project Overview Summary
 
 A centralized tournament and community platform for the Montreal volleyball community.
-
+Comprehensive Overview: [Document](https://docs.google.com/document/d/1D20elx2x9VlumjnlvsVgC6f4pzeUAYu0G83TGLrJm84/edit?usp=sharing)
 ## Problem Statement
 
 Montreal's volleyball community is growing, but tournament information, team registration, and teammate searches are scattered across social media and messaging platforms. For example, the Montreal volleyball Facebook group has about 13.9K members who post to find teammates, join teams, and organize games. This shows strong demand, but it also means:
