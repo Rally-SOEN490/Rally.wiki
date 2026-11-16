@@ -1,6 +1,6 @@
 # Rally: Project Overview Summary
 
-A centralized tournament and community platform for the Montreal volleyball community.
+A centralized tournament and community platform for the Montreal volleyball community.\
 Comprehensive Overview: [Document](https://docs.google.com/document/d/1D20elx2x9VlumjnlvsVgC6f4pzeUAYu0G83TGLrJm84/edit?usp=sharing)
 ## Problem Statement
 
