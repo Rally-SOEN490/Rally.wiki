@@ -129,6 +129,22 @@ This section present the UI mockups corresponding to user stories planned for ea
 
 **Personas:** Sophie (Team Captain) and Marc-Antoine (Organizer) would use this screen to find players to invite to their team. Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use it to find people to play with.
 
+### RALLY-195: Settings Page
+
+**Description:** This lets the user manage their account and the app's behaviour from one screen. It groups the user's e-mail and password, the notifications switch, app preferences (language, color theme, color blind mode, dark mode, large text mode and high contrast mode), help and support, and a request for an organiser account. Log out and Delete account sit at the bottom.
+
+<img width="358" height="716" alt="Screenshot 2026-11-16 at 9 31 00 PM" src="https://github.com/user-attachments/assets/8695b7c0-eea6-444f-b321-b80e05334832" />
+
+**Personas:** Marc-Antoine (Organizer), Sophie (Team Captain), Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use this screen to keep their account secure, choose which alerts they receive and set the language and look of the app. Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would also use it to request an organiser account if they want to run their own tournaments.
+
+### RALLY-197: Navigation Bar
+
+**Description:** This lets the user move between the main sections of the app from a bar at the bottom of every main screen. It has five tabs: Home, Events, Search, Notifications and You (the profile). The current tab is highlighted, and the highlight slides to the tab the user taps.
+
+<img width="406" height="620" alt="Screenshot 2026-11-16 at 9 30 32 PM" src="https://github.com/user-attachments/assets/762095a1-ad39-423e-a9b1-49946ba9923f" />
+
+**Personas:** Marc-Antoine (Organizer), Sophie (Team Captain), Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use this bar to move between finding tournaments and players, their own events, their notifications and their profile without getting lost.
+
 
 ### RALLY-174: See profile badges on player profiles
 **Description:** Shows the badges a player has chosen on their profile, so other players can see them. The Awards screen lists all of a player's earned and locked awards, each with its tier and a progress bar, and lets the player choose up to 4 earned awards to show on their profile.
