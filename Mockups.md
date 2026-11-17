@@ -43,6 +43,7 @@ This section present the UI mockups corresponding to user stories planned for ea
 **Note:** This section presents the mockups for the user stories planned in Iteration 2: the authentication pages, which first appeared in Iteration 1 and now have comments explaining each element and some mockups of the Search page.
 
 ### RALLY-15: Sign Up
+
 **Description:** Allows new users to create an account with their full name, e-mail and password. A confirmation e-mail is sent to verify the address.
 
 <img width="428" height="662" alt="Screenshot 2026-11-04 at 7 52 29 PM" src="https://github.com/user-attachments/assets/10289daf-c137-4a5d-a173-ce7f715f921a" />
@@ -50,6 +51,7 @@ This section present the UI mockups corresponding to user stories planned for ea
 **Personas:** Marc-Antoine (Organizer), Sophie (Team Captain), Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use this screen to create a personal account, so their preferences, teams and tournaments are saved.
 
 ### RALLY-16: Sign In
+
 **Description:** Allows existing users to log in with their e-mail and password. A "Forgot?" link leads to the reset password screen, and new users can go to Sign Up from the same screen.
 
 <img width="386" height="654" alt="Screenshot 2026-11-04 at 7 53 23 PM" src="https://github.com/user-attachments/assets/bebfa4fc-b629-45ac-b58e-05e1dc942e4b" />
@@ -57,6 +59,7 @@ This section present the UI mockups corresponding to user stories planned for ea
 **Personas:** Marc-Antoine (Organizer), Sophie (Team Captain), Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use this screen to log in and access their saved preferences and personal dashboard.
 
 ### RALLY-18: Reset a forgotten password
+
 **Description:** Allows users who can't access their account to enter their e-mail and receive a link to reset their password.
 
 <img width="409" height="653" alt="Screenshot 2026-11-04 at 7 53 36 PM" src="https://github.com/user-attachments/assets/25a17695-81dd-4d40-aa83-55c60ac30238" />
@@ -64,6 +67,7 @@ This section present the UI mockups corresponding to user stories planned for ea
 **Personas:** Marc-Antoine (Organizer), Sophie (Team Captain), Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use this screen to regain access to their account and their saved preferences when they forget their password.
 
 ### RALLY-20: Delete my account
+
 **Description:** Allows users to permanently delete their account from the Settings page. A confirmation dialog explains that the profile, teams and tournament history are removed, and asks for the e-mail and password before deleting. A message confirms the deletion.
 
 <img width="847" height="599" alt="Screenshot 2026-11-04 at 7 54 07 PM" src="https://github.com/user-attachments/assets/35f68608-ca3d-4fe7-bb0c-1370a1c7680f" />
@@ -71,6 +75,7 @@ This section present the UI mockups corresponding to user stories planned for ea
 **Personas:** Marc-Antoine (Organizer), Sophie (Team Captain), Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use this screen if they no longer want to use the app and want their data removed.
 
 ### RALLY-21: Change email or password
+
 **Description:** Allows users to change their e-mail address or password from the Settings page. Both forms ask for the current password first. A new e-mail only takes effect after the user clicks the verification link sent to it, and a new password takes effect right away.
 
 <img width="818" height="579" alt="Screenshot 2026-11-04 at 7 54 45 PM" src="https://github.com/user-attachments/assets/7344c7d6-1a8c-45cb-9365-eeb16156273a" />
@@ -79,6 +84,7 @@ This section present the UI mockups corresponding to user stories planned for ea
 **Personas:** Marc-Antoine (Organizer), Sophie (Team Captain), Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use these screens to keep their account secure and reachable.
 
 ### RALLY-23: Add interest labels to my profile
+
 **Description:** Lets a player choose their interests from their profile. A sheet groups the options into play formats (such as Indoor 6s, Beach 2s), positions (such as Setter, Libero), clubs and other preferences (such as Co-ed, Tournaments, Open gym). The player can select any number of options in each group. The chosen interests are saved to the profile and help others find players who match them.
 
 <img width="518" height="527" alt="Screenshot 2026-11-10 at 7 23 02 PM" src="https://github.com/user-attachments/assets/e7d85f5a-29d8-4f2b-a75f-b823cd88dcbf" />
@@ -86,6 +92,7 @@ This section present the UI mockups corresponding to user stories planned for ea
 **Personas:** Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use this screen to say which formats, positions and clubs they like, so teams and tournaments suit them. Sophie (Team Captain) would see these interests when looking for players for her team.
 
 ### RALLY-24: Link Facebook & Instagram
+
 **Description:** Lets a player connect their Facebook and Instagram accounts to their profile. The two icons under the player's name are the entry point. An unconnected icon is faded and takes the player to Settings, where they add the link. Once a link is connected, tapping its icon opens that Facebook or Instagram profile.
 
 <img width="470" height="676" alt="Screenshot 2026-11-10 at 8 03 54 PM" src="https://github.com/user-attachments/assets/af9f3094-6778-4c74-9ddb-bf53d1822337" />
@@ -101,6 +108,7 @@ This section present the UI mockups corresponding to user stories planned for ea
 **Personas:** Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use this switch to let team captains know they are open to joining a team. Sophie (Team Captain) would see the tag to find players who want to join.
 
 ### RALLY-27: Add a profile bio or status message
+
 **Description:** Lets a player write a short bio or status message that appears in a "Your thought" bubble above their profile picture. Tapping the bubble opens an editor to write or change it, and an empty bio shows the "Your thought" prompt. The profile picture shown beside it also appears on the You tab.
 
 <img width="519" height="522" alt="Screenshot 2026-11-10 at 7 57 27 PM" src="https://github.com/user-attachments/assets/6e61dd5f-1143-4fa7-a3c9-022d5d25cc59" />
@@ -108,26 +116,82 @@ This section present the UI mockups corresponding to user stories planned for ea
 **Personas:** Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use this to introduce themselves and say what they are looking for. Sophie (Team Captain) and Marc-Antoine (Organizer) would read it on a player's profile to get a sense of who they are.
 
 
+### RALLY-174: See profile badges on player profiles
+
+**Description:** Shows the badges a player has chosen on their profile, so other players can see them. The Awards screen lists all of a player's earned and locked awards, each with its tier and a progress bar, and lets the player choose up to 4 earned awards to show on their profile.
+
+<img width="508" height="512" alt="Screenshot 2026-11-10 at 7 24 48 PM" src="https://github.com/user-attachments/assets/0b41ea23-fc12-407b-b93c-180c5e1a8050" />
+
+**Personas:** Sophie (Team Captain) and Marc-Antoine (Organizer) would look at a player's badges to judge their experience before inviting them to a team or tournament. Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use the Awards screen to track their progress and pick the badges they want others to see.
+
+
+## Iteration 3 Mockups
+**Note:** For RALLY-112 and RALLY-115, the filtering mockups were added to the Iteration 2 mockups. The cards, search and sort are described in Iteration 2 above. This section only shows what's new: filtering.
+
+### RALLY-48: Create Tournaments
+
+**Description:** The first step of the tournament creation flow (Setup). The organizer enters the tournament name, location, number of courts, start and end dates and times, registration open and close dates, and a description with the rules. A note says they can publish now and set up pools, playoffs and the schedule once teams have registered.
+
+<img width="408" height="731" alt="Screenshot 2026-11-08 at 5 26 17 PM" src="https://github.com/user-attachments/assets/20a79cc9-0d8b-492c-a3b6-fd8c8e467548" />
+
+**Personas:** Marc-Antoine (Organizer) would use this screen to set up a new tournament with its basic details and registration window.
+
+### RALLY-49: Add divisions to my tournament
+
+**Description:** The second step of the tournament creation flow (Divisions). The organizer adds one or more divisions to the tournament. Each division has its own name, format (such as 6v6), type (co-ed, men or women), level range, maximum number of teams and price per team.
+
+<img width="373" height="486" alt="Screenshot 2026-11-08 at 5 26 35 PM" src="https://github.com/user-attachments/assets/2860dba1-dee9-4e65-92cf-09e4f2169db3" />
+
+**Personas:** Marc-Antoine (Organizer) would use this screen to offer different divisions in one tournament, so teams of different levels and types can register for the one that fits them.
+
 ### RALLY-111: Search Page Toggle
+
 **Description:** Allows users to switch the Search page between Tournaments and Players. The search bar placeholder and the results list change with the toggle, and text search filters the selected list by name.
 
 <img width="760" height="551" alt="Screenshot 2026-11-04 at 7 56 40 PM" src="https://github.com/user-attachments/assets/74ea0c09-c04f-401a-a196-5fcf02857cd9" />
 
 **Personas:** Marc-Antoine (Organizer), Sophie (Team Captain), Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use this screen to look for what they need, either tournaments to join or players to find, from one page.
 
-### RALLY-112: Browse Tournaments
+### RALLY-112: Browse Tournaments (1/2)
+
 **Description:** Shows tournaments as cards that can be searched and sorted. Each card shows the date, name, time, venue, tags (surface and team size, format and level), price per team and how many spots are left, with a Register button.
 
 <img width="535" height="614" alt="Screenshot 2026-11-04 at 7 58 17 PM" src="https://github.com/user-attachments/assets/1a721e22-378e-46ec-a598-1601a7ebfa82" />
 
 **Personas:** Sophie (Team Captain) and Marc-Antoine (Organizer) would use this screen to find and register for tournaments that fit their team. Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use it to find a tournament that suits their level.
 
-### RALLY-115: Browse Players
+### RALLY-112: Browse Tournaments (2/2)
+
+**Description:** A filter sheet opens from the filter button. Tournaments can be filtered by date, format, level, surface and team size, venue, price per team and spots available. Applied filters show as removable chips with a Clear All link, and a badge on the filter button shows how many are active.
+
+<img width="824" height="557" alt="Screenshot 2026-11-04 at 7 59 55 PM" src="https://github.com/user-attachments/assets/0d30eb01-4545-4c69-bb9b-229e1f8d1f3c" />
+
+**Personas:** Marc-Antoine (Organizer), Sophie (Team Captain), Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use the filters to narrow the list to tournaments that suit them.
+
+### RALLY-115: Browse Players (1/2)
+
 **Description:** Shows players as summary cards that can be searched. Each card shows the player's name, an overview of matches, wins and events, and an "Interested in" row of tags (such as level and position), with View profile and Message buttons.
 
 <img width="538" height="626" alt="Screenshot 2026-11-04 at 7 57 29 PM" src="https://github.com/user-attachments/assets/a6f50785-a839-4e17-9655-3e93cbb234fa" />
 
 **Personas:** Sophie (Team Captain) and Marc-Antoine (Organizer) would use this screen to find players to invite to their team. Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use it to find people to play with.
+
+### RALLY-115: Browse Players (2/2)
+
+**Description:** A filter sheet opens from the filter button. Players can be filtered by level, position and "Interested in", and the filters are applied with the Apply button.
+
+<img width="451" height="537" alt="Screenshot 2026-11-04 at 8 00 07 PM" src="https://github.com/user-attachments/assets/6edfed2e-51f5-42fb-8404-ce40641b7954" />
+
+**Personas:** Sophie (Team Captain) and Marc-Antoine (Organizer) would use the filters to find players who fit their team's needs. Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use them to find players at a similar level.
+
+### RALLY-140: Apply to become an organizer
+
+**Description:** This user story lets the user request organizer access from Settings, by describing the tournaments they run and sending the request for a Rally reviewer to answer.
+
+<img width="872" height="581" alt="Screenshot 2026-11-12 at 10 44 05 PM" src="https://github.com/user-attachments/assets/3bbb10a9-7976-45cd-9a20-ee537ae75c85" />
+<img width="563" height="573" alt="Screenshot 2026-11-12 at 10 44 17 PM" src="https://github.com/user-attachments/assets/1470f31e-9024-4e56-9b32-c4f7c947f5f6" />
+
+**Personas:** Marc-Antoine (Organizer) would use this to get organizer access and start creating tournaments. Sophie (Team Captain) and Jordan (Aspiring Player) would use it if they also want to run their own events.
 
 ### RALLY-195: Settings Page
 
@@ -145,47 +209,30 @@ This section present the UI mockups corresponding to user stories planned for ea
 
 **Personas:** Marc-Antoine (Organizer), Sophie (Team Captain), Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use this bar to move between finding tournaments and players, their own events, their notifications and their profile without getting lost.
 
+### RALLY-53: See the registered teams & their players
 
-### RALLY-174: See profile badges on player profiles
-**Description:** Shows the badges a player has chosen on their profile, so other players can see them. The Awards screen lists all of a player's earned and locked awards, each with its tier and a progress bar, and lets the player choose up to 4 earned awards to show on their profile.
+**Description:** Shows the teams registered for a tournament, in order of registration, with the count out of the maximum (for example 10/15). Each team card shows its registration number, team name, number of players and the players' names, with an icon marking the team captain. Spots still open for registration are shown as empty spots.
 
-<img width="508" height="512" alt="Screenshot 2026-11-10 at 7 24 48 PM" src="https://github.com/user-attachments/assets/0b41ea23-fc12-407b-b93c-180c5e1a8050" />
+<img width="228" height="631" alt="Screenshot 2026-11-08 at 5 33 59 PM" src="https://github.com/user-attachments/assets/7846e4b0-7b70-4365-9e98-0e11ae26e485" />
 
-**Personas:** Sophie (Team Captain) and Marc-Antoine (Organizer) would look at a player's badges to judge their experience before inviting them to a team or tournament. Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use the Awards screen to track their progress and pick the badges they want others to see.
+**Personas:** Marc-Antoine (Organizer) would use this screen to see who has signed up, check that teams are complete and know how many spots are left.
+
+### Other mockups 
+**Note:** These mockups were created during Iteration 3 and are not linked to a user story yet, because we are updating the user stories as we go. Comments and links to their user stories will be added in Iteration 4.
+
+<img width="672" height="336" alt="Screenshot 2026-11-08 at 5 27 55 PM" src="https://github.com/user-attachments/assets/88ba9d10-b566-42b3-aeb7-e5a1b813a3d3" />
 
 
-## Iteration 3 Mockups
-**Note:** For RALLY-112 and RALLY-115, the filtering mockups were added to the Iteration 2 mockups. The cards, search and sort are described in Iteration 2 above. This section only shows what's new: filtering.
+## Iteration 4/Release 1 Mockups
 
-### RALLY-112: Browse Tournaments
-**Description:** A filter sheet opens from the filter button. Tournaments can be filtered by date, format, level, surface and team size, venue, price per team and spots available. Applied filters show as removable chips with a Clear All link, and a badge on the filter button shows how many are active.
+### RALLY-36: Create a team
 
-<img width="824" height="557" alt="Screenshot 2026-11-04 at 7 59 55 PM" src="https://github.com/user-attachments/assets/0d30eb01-4545-4c69-bb9b-229e1f8d1f3c" />
+**Description:** This lets the user sign up for a tournament by creating a team, choosing a division and a team name, and becoming its captain.
 
-**Personas:** Marc-Antoine (Organizer), Sophie (Team Captain), Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use the filters to narrow the list to tournaments that suit them.
+<img width="876" height="446" alt="Screenshot 2026-11-12 at 10 45 16 PM" src="https://github.com/user-attachments/assets/336d6fe8-0e06-4a48-91d9-cca050eee977" />
+<img width="326" height="445" alt="Screenshot 2026-11-12 at 10 45 39 PM" src="https://github.com/user-attachments/assets/6f8f2a13-76b2-419b-9ad8-4d9f3fd7ccc1" />
 
-### RALLY-115: Browse Players
-**Description:** A filter sheet opens from the filter button. Players can be filtered by level, position and "Interested in", and the filters are applied with the Apply button.
-
-<img width="451" height="537" alt="Screenshot 2026-11-04 at 8 00 07 PM" src="https://github.com/user-attachments/assets/6edfed2e-51f5-42fb-8404-ce40641b7954" />
-
-**Personas:** Sophie (Team Captain) and Marc-Antoine (Organizer) would use the filters to find players who fit their team's needs. Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use them to find players at a similar level.
-
-### RALLY-48: Create Tournaments
-
-**Description:** The first step of the tournament creation flow (Setup). The organizer enters the tournament name, location, number of courts, start and end dates and times, registration open and close dates, and a description with the rules. A note says they can publish now and set up pools, playoffs and the schedule once teams have registered.
-
-<img width="408" height="731" alt="Screenshot 2026-11-08 at 5 26 17 PM" src="https://github.com/user-attachments/assets/20a79cc9-0d8b-492c-a3b6-fd8c8e467548" />
-
-**Personas:** Marc-Antoine (Organizer) would use this screen to set up a new tournament with its basic details and registration window.
-
-### RALLY-49: Add divisions to my tournament
-
-**Description:** The second step of the tournament creation flow (Divisions). The organizer adds one or more divisions to the tournament. Each division has its own name, format (such as 6v6), type (co-ed, men or women), level range, maximum number of teams and price per team.
-
-<img width="373" height="486" alt="Screenshot 2026-11-08 at 5 26 35 PM" src="https://github.com/user-attachments/assets/2860dba1-dee9-4e65-92cf-09e4f2169db3" />
-
-**Personas:** Marc-Antoine (Organizer) would use this screen to offer different divisions in one tournament, so teams of different levels and types can register for the one that fits them.
+**Personas:** Sophie (Team Captain) would use this to create her team and register it for a tournament. Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use it to start a team and sign up when they want to play in a tournament.
 
 ### RALLY-51: Publish my tournament
 
@@ -213,31 +260,6 @@ This section present the UI mockups corresponding to user stories planned for ea
 
 **Personas:** Marc-Antoine (Organizer) would use this screen to manage a tournament in one place: check its details, see registrations, finish the setup steps, publish the schedule, or cancel it and let players know why.
 
-### RALLY-53: See the registered teams & their players
-
-**Description:** Shows the teams registered for a tournament, in order of registration, with the count out of the maximum (for example 10/15). Each team card shows its registration number, team name, number of players and the players' names, with an icon marking the team captain. Spots still open for registration are shown as empty spots.
-
-<img width="228" height="631" alt="Screenshot 2026-11-08 at 5 33 59 PM" src="https://github.com/user-attachments/assets/7846e4b0-7b70-4365-9e98-0e11ae26e485" />
-
-**Personas:** Marc-Antoine (Organizer) would use this screen to see who has signed up, check that teams are complete and know how many spots are left.
-
-### Other mockups 
-**Note:** These mockups were created during Iteration 3 and are not linked to a user story yet, because we are updating the user stories as we go. Comments and links to their user stories will be added in Iteration 4.
-
-<img width="672" height="336" alt="Screenshot 2026-11-08 at 5 27 55 PM" src="https://github.com/user-attachments/assets/88ba9d10-b566-42b3-aeb7-e5a1b813a3d3" />
-
-
-## Iteration 4/Release 1 Mockups
-
-### RALLY-140: Apply to become an organizer
-
-**Description:** This user story lets the user request organizer access from Settings, by describing the tournaments they run and sending the request for a Rally reviewer to answer.
-
-<img width="872" height="581" alt="Screenshot 2026-11-12 at 10 44 05 PM" src="https://github.com/user-attachments/assets/3bbb10a9-7976-45cd-9a20-ee537ae75c85" />
-<img width="563" height="573" alt="Screenshot 2026-11-12 at 10 44 17 PM" src="https://github.com/user-attachments/assets/1470f31e-9024-4e56-9b32-c4f7c947f5f6" />
-
-**Personas:** Marc-Antoine (Organizer) would use this to get organizer access and start creating tournaments. Sophie (Team Captain) and Jordan (Aspiring Player) would use it if they also want to run their own events.
-
 ### RALLY-225: See a tournament
 
 **Description:** This lets the user see a tournament's details, such as the date, venue, price and how many teams have signed up, and sign up once sign-ups are open.
@@ -247,13 +269,5 @@ This section present the UI mockups corresponding to user stories planned for ea
 **Personas:** Sophie (Team Captain), Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use this page to check the details of a tournament and see whether they can still sign up. Marc-Antoine (Organizer) would see the page the way players see it.
 
 
-### RALLY-36: Create a team
 
-**Description:** This lets the user sign up for a tournament by creating a team, choosing a division and a team name, and becoming its captain.
-
-<img width="876" height="446" alt="Screenshot 2026-11-12 at 10 45 16 PM" src="https://github.com/user-attachments/assets/336d6fe8-0e06-4a48-91d9-cca050eee977" />
-<img width="326" height="445" alt="Screenshot 2026-11-12 at 10 45 39 PM" src="https://github.com/user-attachments/assets/6f8f2a13-76b2-419b-9ad8-4d9f3fd7ccc1" />
-
-
-**Personas:** Sophie (Team Captain) would use this to create her team and register it for a tournament. Alex (Beginner Player), Maria (Casual Player), and Jordan (Aspiring Player) would use it to start a team and sign up when they want to play in a tournament.
 
