@@ -8,7 +8,8 @@ Each model is compared with two hosting costs from the [Budget](Budget) page. Th
 
 Organizers could pay to have their tournaments promoted so that more players see them, through different channels. The first channel would be a featured spot on the home page or other channels like push notifications, email, or SMS. An organizer would pay a price for each promotion, and each channel could have its own price. In these tables one promotion means one tournament shown in the featured spot for a set period, such as a week. The length is an example and is not decided. Revenue is the price times the number of promotions sold in a month.
 
-![Monthly revenue by promotions sold, against the running cost](images/economic-promotions.png)
+<img alt="image" src="https://github.com/user-attachments/assets/1f6d03eb-8772-42a4-91e3-db31054fc8f6" />
+
 
 | Price of one promotion | Promotions per month to cover $10.01 | Promotions per month to cover $55.88 |
 |---:|---:|---:|
@@ -20,7 +21,7 @@ Organizers could pay to have their tournaments promoted so that more players see
 
 The organizer pays Rally a fee for each player in a tournament. MyTeamClick, the market leader for volleyball tournament in Montreal, charges $2 per player per tournament. Revenue is the fee times the players times the tournaments in a month, and the chart shows one tournament.
 
-![Monthly revenue from one tournament, by players, against the running cost](images/economic-participants.png)
+<img alt="image" src="https://github.com/user-attachments/assets/6bdaf00f-f149-44e4-a94d-3f32325dedda" />
 
 | Fee per player | Players to cover $10.01 | Players to cover $55.88 |
 |---:|---:|---:|
@@ -32,7 +33,7 @@ The organizer pays Rally a fee for each player in a tournament. MyTeamClick, the
 
 An organizer pays a monthly plan. It would bring in recurring revenue while organizers stay subscribed. We still need to decide what the plan includes and how to bill it. Revenue is the monthly price times the number of organizers subscribed.
 
-![Monthly revenue by organizers subscribed, against the running cost](images/economic-subscription.png)
+<img alt="image" src="https://github.com/user-attachments/assets/a5411262-e24e-4e17-984f-a94b5d329264" />
 
 | Monthly price | Organizers to cover $10.01 | Organizers to cover $55.88 |
 |---:|---:|---:|
