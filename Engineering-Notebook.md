@@ -1,5 +1,3 @@
-# Engineering Notebook
-
 This notebook records the problems we hit while building Rally, the options we weighed, what we chose and why, what we rejected, and what we carried into later work. Each entry links to the issue and pull request where the discussion and evidence live.
 
 | # | Entry | Date | Issue / PR |
