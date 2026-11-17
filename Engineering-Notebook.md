@@ -7,7 +7,7 @@ This notebook records the problems we hit while building Rally, the options we w
 | 1 | Moving from MongoDB to PostgreSQL, and the problems found along the way | Oct 17, 2026 | [#215](https://github.com/Rally-SOEN490/Rally/issues/215) / [PR #216](https://github.com/Rally-SOEN490/Rally/pull/216) |
 | 2 | Cancelling the gender setting | Nov 1-2, 2026 | [#266](https://github.com/Rally-SOEN490/Rally/issues/266) / [PR #310](https://github.com/Rally-SOEN490/Rally/pull/310) |
 | 3 | Merge commits instead of squash merges | Nov 8, 2026 | [#325](https://github.com/Rally-SOEN490/Rally/issues/325) / [PR #326](https://github.com/Rally-SOEN490/Rally/pull/326) |
-| 4 | Cross-cutting lessons | - | - |
+| 4 | Applicable lessons | - | - |
 
 ---
 
@@ -130,7 +130,7 @@ The settings change was made directly on GitHub, so it is not part of the diff. 
 
 ---
 
-## Entry 4: Cross-cutting lessons
+## Entry 4: Applicable lessons
 
 | Lesson | Where it first appeared | Where it was applied later |
 |--------|------------------------|----------------------------|
