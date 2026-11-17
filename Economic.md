@@ -1,6 +1,6 @@
 ## Revenue Model
 
-Rally's revenue model has not been decided. The team and our Stakeholder, Chau, are still discussing three options: paid tournament promotions, a fee per player and a subscription for organizers. The tables below work out example figures for each so they can be compared. The prices and quantities are examples not forecasts and all amounts are in Canadian dollars. 
+Rally's revenue model has not been decided. The team and our Stakeholder, Chau, are still discussing three options, or a combination of them: paid tournament promotions, a fee per player and a subscription for organizers. The tables below work out example figures for each so they can be compared. The prices and quantities are examples not forecasts and all amounts are in Canadian dollars. 
 
 Each model is compared with two hosting costs from the [Budget](Budget) page. The first is $10.01 per month if only the API host is paid. The second is $55.88 per month with a paid database, storage and a domain. It counts only the costs listed on the Budget page, so it leaves out payment fees, taxes, the unpriced items in the Deployment Plan and our own time.
 
@@ -48,6 +48,26 @@ An organizer pays a monthly plan. It would bring in recurring revenue while orga
 | Paid promotions | $20 per promotion | 1 promotion | 3 promotions |
 | Fee per player | $3 per player, one tournament | 4 players | 19 players |
 | Subscription | $25 per month | 1 organizer | 3 organizers |
+
+## Market Opportunity
+
+Rally could host multiple tournaments every weekend, which would give organizers and players regular use of one platform. We have not counted how many tournaments run in Montreal, so this is our expectation and not a measured figure.
+
+## Benefit to the Community
+
+Revenue is not the only reason Rally is worth building, and it may earn little or nothing at first. The goal beyond income is to make volleyball more accessible and to contribute to the Montreal volleyball community by creating a good platform for organizers and players. Today tournaments, teams and teammates are spread across social media and messaging apps. The Montreal volleyball Facebook group alone has about 13.9K members who post to find teammates, join teams and organize games, and newcomers have few ways to find teams with open positions (see the [project overview](Home)). Rally brings tournaments, teams and players into one platform, and it aims to be open to newcomers as well as experienced players (see the [Diversity Statement](Diversity-Statement)).
+
+Nothing has launched yet, so we have no results. These are the measures we would track from our own data once players and organizers use Rally.
+
+| What we want | How we would measure it | Example target |
+|---|---|---|
+| More players on one platform instead of scattered posts | Registered player accounts, compared with the Facebook group's 13.9K members | 1% of the group, about 140 accounts |
+| Players find teams more easily | Players who mark themselves as looking for a team and then join a team through Rally | To agree with Chau |
+| Newcomers can get started | Players who choose the beginner level, and players with no earlier team who join one | To agree with Chau |
+| Organizers run tournaments in one place | Tournaments published, and teams and players registered in each | To agree with Chau |
+| Players stay involved | Players registered in more than one tournament | To agree with Chau |
+
+The 1% target is only an example worked out from the 13.9K figure. The other targets are not set yet.
 
 ## Assumptions and Limits
 
