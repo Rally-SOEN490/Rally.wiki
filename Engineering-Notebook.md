@@ -16,8 +16,6 @@ This notebook records the problems we hit while building Rally, the options we w
 ### Problem
 The project needed a real database behind Firebase Auth. Accounts existed only as Firebase logins, so Rally had nowhere to store its own user data (name, age confirmation, member-since date). The stack was also documented around MongoDB, and the data we expect to store (users, then teams and results) is relational.
 
-> *Add: one sentence on why the team decided to leave MongoDB (relational data, tooling, course requirements, etc.). The PR states the switch but not the reasoning.*
-
 ### Options considered
 
 | Option | Outcome |
@@ -107,8 +105,6 @@ Remove the feature end to end (Settings UI, `getMyGender`/`saveMyGender`, `GET`/
 
 ### Problem
 `CONTRIBUTING.md` requires merge commits, but the repository still allowed squash merging and the `merge-pr` agent skill still told agents to squash. The written process and the actual tooling disagreed.
-
-> *Add: why the team prefers merge commits (for example, preserving per-commit history and the AI-use acknowledgments recorded in each commit message).*
 
 ### Options considered
 
