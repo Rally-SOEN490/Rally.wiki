@@ -293,3 +293,35 @@ Short check-in on the progress of Release 1 and what is left to do, following th
 |---|---|---|
 | Finish the remaining work for Release 1 | Everyone | **November 17, 2026** |
 
+## Meeting #10: Iteration 5 Planning
+
+**Date:** November 18, 2026  
+**Note Taker:** My-Linh Tang
+
+### Attendance
+
+| Status | Members |
+|---|---|
+| **Present** | Hoang Vu, Emily, My Linh, Vincent, Haichuan, Ayman, Botao, Madison  |
+| **Absent** | Francois, Victor |
+
+### Discussion
+
+- The team went over the plan for Iteration 5. Iteration 5 will be split in 2 weeks. First week will be for research. Each person was assigned to 1 or more spike that needs to be researched. Second week will be for finishing features from the last iteration. A member who finishes their spike research can start coding. By the end of next week, everyone knows their spike and has mockups, decisions on how to implement it, and a plan for building it through Release 2 (with the new user stories added to the iterations). Each person/team presents their spike to the team to get feedback, so everyone knows what is happening. This spreads the work evenly and helps each member know their topic well.
+- The team will stop using Google Docs for the to-do list because it is not efficient. We will start documenting the to-do list & comments on the context directly on github. 
+
+### Action Items
+
+| Action Item | Assigned To | Deadline |
+|---|---|---|
+| Spike: Investigate using AI to automatically edit volleyball videos | Victor | November 25th |
+| Spike: Tournament day: scores, standings and results | Francois, My-Linh, Madison, Haichuan | November 25th |
+| Spike: Schedule generation and match formats | Vincent | November 25th |
+| Spike: Tournament setup: pools and playoffs | Hoang Vu | November 25th |
+| Spike: Find out how to publish the app on the Google Play Store| Botao | November 25th |
+| Spike: Find out how to publish the app on the Apple App Store | Emily | November 25th |
+| Spike: Decide how notifications work | Botao & Hoang Vu| November 25th |
+| Spike: Staging Deployment | Botao & Hoang Vu| November 25th |
+| Present the spike to the team for feedback | Everyone | November 25th  |
+| Research other apps (MyTeamClick, Dig-it)| Everyone | November 25th  |
+
