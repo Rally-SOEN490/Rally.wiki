@@ -321,7 +321,7 @@ Short check-in on the progress of Release 1 and what is left to do, following th
 | Spike: Find out how to publish the app on the Google Play Store| Botao | November 25th |
 | Spike: Find out how to publish the app on the Apple App Store | Emily | November 25th |
 | Spike: Decide how notifications work | Botao & Hoang Vu| November 25th |
-| Spike: Staging Deployment | Botao & Hoang Vu| November 25th |
+| Spike: Staging Deployment | Ayman| November 25th |
 | Present the spike to the team for feedback | Everyone | November 25th  |
 | Research other apps (MyTeamClick, Dig-it)| Everyone | November 25th  |
 
