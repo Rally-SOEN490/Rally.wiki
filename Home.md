@@ -66,3 +66,11 @@ Tournaments differ in format, scoring system, bracket structure, and rules, so o
 **Chau** is the Product Owner. He owns a private fitness and strength-conditioning business in Montreal with over 10 years of experience. He is a high-level volleyball player, an active tournament organizer, and the owner of the nine-man team SunBirds, which finished second at this year's national tournament. His experience as both player and organizer informs the project's needs.
 
 **His goal:** a modern, centralized platform where Montreal players can discover tournaments, find teams and teammates, and stay connected with the local volleyball community.
+
+***
+
+## Grades
+
+[Grades](https://liveconcordia.sharepoint.com/:f:/t/SOEN490CapstoneF26-W27/IgDs-9Xs7OAuT51bhhcVDOQdAUjQGzXG_wajoq15b6JzQsQ?e=dtmzpD)
+
+You must log in with your Concordia credentials.
