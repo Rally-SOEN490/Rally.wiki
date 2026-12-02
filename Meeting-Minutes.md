@@ -325,3 +325,55 @@ Short check-in on the progress of Release 1 and what is left to do, following th
 | Present the spike to the team for feedback | Everyone | November 25th  |
 | Research other apps (MyTeamClick, Dig-it)| Everyone | November 25th  |
 
+## Meeting #11: Iteration 5 Continuation
+
+**Date:** November 25, 2026  
+**Note Taker:** My-Linh Tang
+
+### Attendance
+
+| Status | Members |
+|---|---|
+| **Present** | Hoang Vu, Emily, My Linh, Vincent, Haichuan, Ayman, Botao, Madison, Francois, Victor   |
+| **Absent** ||
+
+## Discussion
+The team discussed research done over the last week: notifications, app store requirements, deployment, AI features, and the remaining tournament features.
+
+**General:** Everyone commented on their corresponding spike with updates and what to do next.
+
+**Notifications:** The notifications toggle turns on the individual notification toggles. Tapping a notification opens the page it relates to. The developer account ($100) needs a team discussion.
+
+**Play Store:** We need to host 3 web pages and look into the security and testing needed before deployment. Monetization is postponed; the focus is getting as many users as possible. A privacy policy and a way to block/report users are required.
+
+**App Store:** The Apple developer account costs $100 USD/year. A privacy policy and a way to block/report users are required. TestFlight can release to a limited group first. We need a splash screen and a logo, Firebase variables created as EAS variables, and a hosted database. Login must also work with Sign in with Apple.
+
+**Staging and deployment:** A staging environment would double the cloud hosting cost, and its only benefit is catching integration issues when several features are live, so it is not necessary. Decision: no staging environment; use Supabase for the database in production. Azure can host everything but costs more. Frontend and backend hosting is still to be decided.
+
+**AI (highlight reels):** The first part is computer vision: models that detect who spiked or dug. Training on Google Colab is free. The subscription is about $15/month, and development database and storage should fit in the free tiers. The main cost is AI training; cost per user is time and depends on usage. Victor focuses on the AI part for the rest of the capstone. A nice-to-have is highlights on the profile. Features must be confirmed with Chau.
+
+**Create tournament and schedule:** Organizers can open "game set up", with a default format to make setup easier. User stories are needed for the schedule.
+
+**Scores / tournament day:** Add a schedule view as a grid; ask Chau.
+
+## Action Items
+| Action Item | Assigned To | Deadline |
+|---|---|---|
+| Comment on your spike with updates and next steps | Everyone | December 1st, 2026 |
+| Create the mockup for the notifications page; research Google Play vs iOS | Botao | December 1st, 2026 |
+| Work on AI (computer vision) | Victor | December 1st, 2026 |
+| Create the epic and user stories for AI features; present to Chau | Victor | December 1st, 2026  |
+| Create user stories and mockups for the match tournament scores; ask Chau | Madison, Francois, Haichuan, My-Linh | December 1st, 2026 |
+| Create user stories and mockups for the schedule | Vincent | December 1st, 2026 |
+| End-to-end test | Haichuan, Emily, Vincent, Madison | December 1st, 2026 |
+| RALLY-231: Keep users logged in on iOS after closing the app | My Linh | December 1st, 2026 |
+| RALLY-26: View a player's profile | Botao | December 1st, 2026 |
+| RALLY-193: Clean up migrations before R2 (move fake data to a seed, squash) Label: tech-deb | Hoang Vu | December 1st, 2026 |
+| RALLY-192: Fix performance on profile page load due to badge | Hoang Vu | December 1st, 2026 |
+| RALLY-53: See the registered teams and their players, RALLY-46: View a team page, RALLY-38: Ask to join a team in a tournament | Emily | December 1st, 2026 |
+| RALLY-281: Open Game set up for a division| Francois | December 1st, 2026 |
+| RALLY-294: Add rally timestamp preparation | Victor | December 1st, 2026 |
+
+
+
+
