@@ -368,7 +368,6 @@ The team discussed research done over the last week: notifications, app store re
 | End-to-end test | Haichuan, Emily, Vincent, Madison | December 1st, 2026 |
 | RALLY-231: Keep users logged in on iOS after closing the app | My Linh | December 1st, 2026 |
 | RALLY-26: View a player's profile | Botao | December 1st, 2026 |
-| RALLY-193: Clean up migrations before R2 (move fake data to a seed, squash) Label: tech-deb | Hoang Vu | December 1st, 2026 |
 | RALLY-192: Fix performance on profile page load due to badge | Hoang Vu | December 1st, 2026 |
 | RALLY-53: See the registered teams and their players, RALLY-46: View a team page, RALLY-38: Ask to join a team in a tournament | Emily | December 1st, 2026 |
 | RALLY-281: Open Game set up for a division| Francois | December 1st, 2026 |
