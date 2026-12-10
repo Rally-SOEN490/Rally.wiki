@@ -412,6 +412,7 @@ The team reviewed the Iteration 6 tickets, clarified questions about tournaments
 | RALLY-30: Frontend implementation for tournament day UI | Haichuan | December 15th, 2026 |
 | RALLY-260: Inconsistency between inline error and pop up usage | Madison | December 15th, 2026 |
 | RALLY-216: Edit the schedule, RALLY-217: Publish the schedule, RALLY-306: Swap, lock and remove matches, RALLY-307: See the draft schedule, RALLY-308: Change a match's referee | Vincent | January 17th, 2027 |
+
 Note that those who do not have anything currently assigned have already completed their assigned user story or are in the works of completing. 
 
 
