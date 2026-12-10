@@ -373,6 +373,45 @@ The team discussed research done over the last week: notifications, app store re
 | RALLY-281: Open Game set up for a division| Francois | December 1st, 2026 |
 | RALLY-294: Add rally timestamp preparation | Victor | December 1st, 2026 |
 
+## Meeting #12: Iteration 6 Continuation
 
+**Date:** December 9, 2026  
+**Note Taker:** Emily Ng
+
+### Attendance
+
+| Status | Members |
+|---|---|
+| **Present** | Emily, Francois, My Linh, Hoang Vu, Vincent, Haichuan |
+| **Absent** | Ayman, Botao, Madison, Victor |
+
+### Discussion
+
+The team reviewed the Iteration 6 tickets, clarified questions about tournaments, and reorganized the backlog.
+
+**Iteration 6 review:** Went over the Iteration 6 tickets and what is left to finish.
+
+**Tournaments:** Asked questions and clarified how the tournament features should work.
+
+**Withdrawal and waiting list:** Discussed what should happen when a team withdraws from a tournament, and whether a waiting list should fill the open spot. Related stories: RALLY-56 (withdraw from a tournament), RALLY-88 (withdrawal after pools or bracket exist), RALLY-60 (take a waitlist spot automatically) and RALLY-300 (leave a team after sign-ups close).
+
+**Scope change and backlog:** Changed the scope, went through the user stories, and updated and organized the backlog. RALLY-56, RALLY-58 (edit my tournament) and RALLY-88 are now in Iteration 7. RALLY-76 (seed teams randomly) was closed because it is covered by another user story.
+
+**Assignments:** Assigned user stories to team members.
+
+### Action Items
+
+| Action Item | Assigned To | Deadline |
+|---|---|---|
+| RALLY-80: Generate the matches of a normal pool | Vincent | December 15th, 2026 |
+| RALLY-213: Generate the matches of a cross-pool | Vincent | December 15th, 2026 |
+| RALLY-83: Generate a suggested schedule | Vincent | December 15th, 2026 |
+| RALLY-305: Limit the matches a team plays in a day | Vincent | December 15th, 2026 |
+| RALLY-54: Mark a team as paid | My Linh | December 15th, 2026 |
+| RALLY-228: Never print organizer review links outside local development | Francois | December 15th, 2026 |
+| RALLY-30: Frontend implementation for tournament day UI | Haichuan | December 15th, 2026 |
+| RALLY-260: Inconsistency between inline error and pop up usage | Madison | December 15th, 2026 |
+| RALLY-216: Edit the schedule, RALLY-217: Publish the schedule, RALLY-306: Swap, lock and remove matches, RALLY-307: See the draft schedule, RALLY-308: Change a match's referee | Vincent | January 17th, 2027 |
+Note that those who do not have anything currently assigned have already completed their assigned user story or are in the works of completing. 
 
 
